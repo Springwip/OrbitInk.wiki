@@ -370,6 +370,12 @@ in the **Library** list, so you can see at a glance what you have read.
 Marking a book as finished also counts toward your total **Books Read** stat.
 You can mark books as finished from **Browse Files** without opening them.
 
+At the end of a book, a menu suggests the next books from the same folder. While it is on
+screen, shortcuts that act on the page (clipping, word lookup, footnotes, bookmark) do
+nothing, since the page is hidden; they work again once the menu is closed. For a book at
+the root of the card, the firmware's own files, `My Clippings.txt` and `crash_report.txt`,
+are never suggested.
+
 Two optional settings in **Settings > System > Files & Cache** tidy up after
 finished books: **Move Finished Books to Read Folder** moves them to `/Read/` on
 the SD card, and **Clear Finished Books from History** removes a book from your

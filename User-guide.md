@@ -130,6 +130,11 @@ refresh after file changes or transfers.
   book titles and authors or filenames, compact or expanded rows, and a list or cover grid
   for **Recently Opened View**. You can also hide finished books, show series
   and genre, and filter which book formats appear.
+- **Series:** With series shown, the volumes of a series sit in one stack. Open
+  it to see the volumes in reading order, each with its own play button.
+  **Continue the series** opens the first volume not yet finished: the button
+  reads **Start volume N** while that volume has never been opened, and
+  **Resume volume N** once it has a reading position.
 - **Book actions:** EPUB books can offer **Reading Stats** without
   opening the book, when tracking is enabled for the device and that book.
   The action menu also includes book-specific controls such as **Mark Finished**
@@ -611,6 +616,10 @@ Change the individual side-button actions in **Settings > Controls > Side Button
 
 If the Power button's short-press action is set to "Next Page", you can also turn to the next page by briefly pressing the Power button.
 
+On the EEGO A4, while the screen finishes showing a text page, OrbitInk prepares the next page
+in the direction you are reading, so the following turn can skip drawing it. Pages with
+images, publisher page numbers or highlights, and footnote previews, are drawn as before.
+
 ### Chapter Navigation
 
 - **Next Chapter:** Press and **hold** the **Right** (or **Down**) side button briefly, then release.
@@ -695,6 +704,11 @@ OrbitInk highlights them on the reading page: use the direction buttons to
 choose one and **Confirm** to open it, or tap the reference. Links without a
 visible target use a list instead. Press **Back** to return to your original
 reading position.
+
+Links to an anchor anywhere in a chapter work, including the anchors that converters such as
+Calibre put on `<span>` elements and anchors far into a long chapter. The first jump into a
+chapter already laid out can take a moment longer, while OrbitInk records that anchor; later
+jumps are immediate.
 
 After following an in-book link to a full chapter, sleeping or closing the book reopens on the last page read. Back retains the three most recent link origins across reopening and KOReader sync. If you close a transient footnote preview, the book resumes on the page that opened that preview, with any earlier link origins still available through Back.
 
