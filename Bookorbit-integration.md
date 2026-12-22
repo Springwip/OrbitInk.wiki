@@ -105,6 +105,12 @@ written, so the next sync compares both sides again and offers the choice. When 
 BookOrbit it took the reset, then sends your position as reading on from it, so that it is
 shared instead of held.
 
+When the file on your reader is another copy of the book than the server's (an older file or
+another edition), BookOrbit keeps only its percentage and serves it back without a position.
+The upload then counts as synced when BookOrbit serves this reader's own percentage back. Such a
+book is shared as a percentage only: to share exact positions with your other readers, download
+it again from the BookOrbit catalog on the device.
+
 Each device remembers its last sync of each book (the server's date and the position both sides were left at) in a small file next to the book's cache, and every sync updates it whichever mode is active, so the history smart sync relies on is already in place when you enable it. A book last synced with v1.6.1+bookorbit.1 or earlier has the date only, and goes by it until its next sync settles the progress.
 
 BookOrbit identifies books by the binary partial-MD5 hash of the EPUB file (the same "Binary" matching KOReader offers), so the **same EPUB file** has to be present on both readers for positions to pair up. A book downloaded from your BookOrbit catalog is the exact file your server knows about, so it matches automatically.

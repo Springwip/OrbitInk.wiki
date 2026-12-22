@@ -200,6 +200,12 @@ tab for one EPUB book:
 - **Placeholder** replaces pictures with their alternative text.
 - **Suppress** removes pictures.
 
+Pictures are reduced by averaging every source pixel they cover, then spread
+over the screen's gray levels. On the EEGO A4, a page with pictures shows its
+gray levels without going through a blank screen first, and the menu, Home or
+Settings screen opened after a gray picture takes one complete refresh, with a
+short flash, so the picture leaves no trace.
+
 Gray usually looks better for photos. These options are separate from
 **Text Anti-Aliasing**, which only smooths text. Existing global and per-book
 image preferences are preserved.

@@ -793,7 +793,7 @@ OrbitInk is in active development. These are the current limits:
   seconds to convert for the sleep screen and Home-screen thumbnail. If a book
   is slow to open, use the built-in [EPUB optimization](https://github.com/Springwip/OrbitInk/wiki/Webserver#epub-optimization)
   before uploading it.
-- **Image formats:** Most JPG, PNG, and non-interlaced GIF images in EPUBs display correctly. GIF covers and thumbnails are supported; animated GIFs show their first frame. Damaged, oversized, interlaced GIFs and progressive JPEGs are not supported.
+- **Image formats:** Most JPG, PNG, and non-interlaced GIF images in EPUBs display correctly. GIF covers and thumbnails are supported; animated GIFs show their first frame. Damaged, oversized and interlaced GIFs are not supported. Progressive JPEGs, in books and as covers, are decoded at the scale their size on screen needs when the memory allows it, and otherwise shown from their 1/8 preview, which looks blurred.
 - **Built-in reader fonts:** Chinese, Japanese, Korean, Arabic, Greek, Hebrew, and Farsi need a custom SD card font; see [Supported Languages](#supported-languages).
 - **XTC books:** The XTC/XTCH format is no longer supported. Files left on the card are not deleted, are not listed in Library and open nothing; convert them to EPUB to read them.
 
