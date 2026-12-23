@@ -10,11 +10,10 @@ registre n'en garde que les décisions. Les commits amont ne sont jamais repris 
 depuis décembre 2026, ils entrent tous en conflit et sont portés à la main. La présence
 d'un changement se vérifie dans le code, pas au titre du commit.
 
-**Règle permanente (mainteneur, 15/12/2026)** : chaque mise à jour d'un projet suivi est
-comparée à OrbitInk. Ce qui est meilleur que notre code est incorporé, pas seulement
-signalé : chaque pick retenu reçoit une version cible (bêta en cours ou suivante) et est
-transmis à la production de cette version. Le [gel fonctionnel de la bêta.5](https://github.com/Springwip/OrbitInk/blob/f59a5b48183172b20b9975cb2652769aa5a53cb4/docs/project/beta5-plan.md) prévaut : seuls les correctifs et améliorations qui préservent le périmètre validé entrent dans cette bêta ; les fonctions nouvelles attendent le cycle suivant. « À surveiller » ne sert que pour ce qu'on ne
-peut pas encore juger (matériel absent, mesure à faire, gros portage à planifier).
+**Règle permanente (mainteneur, 23/12/2026)** : la veille analyse et propose, le mainteneur
+décide. Rien n'est intégré sans analyse de compatibilité ni accord du mainteneur. « À
+surveiller » ne sert que pour ce qu'on ne peut pas encore juger (matériel absent, mesure à
+faire, gros portage à planifier).
 
 Critères de tri : ne retenir que ce qui sert l'EEGO A4, la Metalio E-Ink 4 Plus, le
 moteur de lecture, la synchro BookOrbit, la sécurité ou la stabilité, selon l'ordre des
