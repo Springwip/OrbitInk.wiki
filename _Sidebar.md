@@ -31,3 +31,7 @@
 - [Nearby File Transfer](https://github.com/Springwip/OrbitInk/wiki/Nearby-file-transfer)
 - [Plugins](https://github.com/Springwip/OrbitInk/wiki/Sd-plugins)
 - [Data Cache](https://github.com/Springwip/OrbitInk/wiki/Data-cache)
+
+**Project notes**
+
+- [Upstream watch (French)](https://github.com/Springwip/OrbitInk/wiki/Upstream-watch)

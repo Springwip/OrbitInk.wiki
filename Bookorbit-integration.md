@@ -16,7 +16,7 @@ See the [Home guide](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-home) 
 
 The device signs in with your account's **KOReader sync credentials**, not your BookOrbit web login. Create them once, in **Settings → Devices & Sync → KOReader**, with **Create credentials** — each BookOrbit account has a single set, shared by all of its readers. Once they exist, the page's **Setup** panel shows the **Sync server URL**:
 
-![The KOReader Sync page of BookOrbit's settings, with the Sync server URL in its Setup panel](https://raw.githubusercontent.com/Springwip/OrbitInk/3c728bb75bd916b3cba93cdabd0e199b81a0fc59/docs/images/bookorbit/koreader.png)
+![The KOReader Sync page of BookOrbit's settings, with the Sync server URL in its Setup panel](https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/bookorbit-koreader.png)
 
 That URL is what the device asks for below. The preconfigured plugin offered on the same page is for actual KOReader devices — this firmware needs only the URL and the credentials.
 

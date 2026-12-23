@@ -50,19 +50,19 @@ file is not changed.
 
 ### Examples
 
-<img src="https://raw.githubusercontent.com/Springwip/OrbitInk/3c728bb75bd916b3cba93cdabd0e199b81a0fc59/docs/images/focus-reading/focus-reading.jpg" height="500" alt="Comparison of the same page with and without Focus Reading enabled" />
+<img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/focus-reading.jpg" height="500" alt="Comparison of the same page with and without Focus Reading enabled" />
 
 _Left: Focus Reading off. Right: Focus Reading on. Both using Literata._
 
-<img src="https://raw.githubusercontent.com/Springwip/OrbitInk/3c728bb75bd916b3cba93cdabd0e199b81a0fc59/docs/images/focus-reading/focus-reading-notoserif.jpg" height="500" alt="Focus Reading with Noto Serif font" />
+<img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/focus-reading-notoserif.jpg" height="500" alt="Focus Reading with Noto Serif font" />
 
 _Focus Reading with Noto Serif font._
 
-<img src="https://raw.githubusercontent.com/Springwip/OrbitInk/3c728bb75bd916b3cba93cdabd0e199b81a0fc59/docs/images/focus-reading/focus-reading-merriweather.jpg" height="500" alt="Focus Reading with Merriweather font" />
+<img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/focus-reading-merriweather.jpg" height="500" alt="Focus Reading with Merriweather font" />
 
 _Focus Reading with Merriweather font._
 
-<img src="https://raw.githubusercontent.com/Springwip/OrbitInk/3c728bb75bd916b3cba93cdabd0e199b81a0fc59/docs/images/focus-reading/focus-reading-atkinson.jpg" height="500" alt="Focus Reading with Atkinson Hyperlegible Next font" />
+<img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/focus-reading-atkinson.jpg" height="500" alt="Focus Reading with Atkinson Hyperlegible Next font" />
 
 _Focus Reading with Atkinson Hyperlegible Next font._
 
