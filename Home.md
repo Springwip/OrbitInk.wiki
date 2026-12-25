@@ -38,7 +38,6 @@ These guides follow [2.1.0-beta.8](https://github.com/Springwip/OrbitInk/release
 **Files and tools**
 
 - [Web Server Guide](https://github.com/Springwip/OrbitInk/wiki/Webserver)
-- [Plugins](https://github.com/Springwip/OrbitInk/wiki/Sd-plugins)
 - [Data Cache](https://github.com/Springwip/OrbitInk/wiki/Data-cache)
 
 [Build the firmware](https://github.com/Springwip/OrbitInk/blob/develop/docs/development/getting-started.md)

@@ -21,7 +21,7 @@ Minimum requirement: one `.dict` or `.dict.dz` and one uncompressed `.idx` file 
 ## French Dictionary
 
 **Settings > Reading > Dictionaries** can download the French Wiktionnaire over Wi-Fi, unpack it on
-the SD card and select it. No computer and no plugin are needed.
+the SD card and select it. No computer is needed.
 
 | Choice | Download | On the card | Content |
 | --- | --- | --- | --- |

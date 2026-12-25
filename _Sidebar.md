@@ -26,7 +26,6 @@
 **Files and tools**
 
 - [Web Server Guide](https://github.com/Springwip/OrbitInk/wiki/Webserver)
-- [Plugins](https://github.com/Springwip/OrbitInk/wiki/Sd-plugins)
 - [Data Cache](https://github.com/Springwip/OrbitInk/wiki/Data-cache)
 
 **Project notes**

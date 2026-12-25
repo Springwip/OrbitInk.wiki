@@ -1,6 +1,6 @@
 # OrbitInk User Guide
 
-This guide covers day-to-day device use. Your books, settings, and reading progress are stored on the SD card, the small memory card inside the device. For focused reference material, see [Reader Features](https://github.com/Springwip/OrbitInk/wiki/Reader-features), [Controls](https://github.com/Springwip/OrbitInk/wiki/Controls), [SD Card Fonts](https://github.com/Springwip/OrbitInk/wiki/Sd-card-fonts), [File Transfer](https://github.com/Springwip/OrbitInk/wiki/Webserver), [Plugins](https://github.com/Springwip/OrbitInk/wiki/Sd-plugins), and [Troubleshooting](https://github.com/Springwip/OrbitInk/wiki/Troubleshooting). For touch gestures, see [Touch Navigation](https://github.com/Springwip/OrbitInk/wiki/Touch-navigation).
+This guide covers day-to-day device use. Your books, settings, and reading progress are stored on the SD card, the small memory card inside the device. For focused reference material, see [Reader Features](https://github.com/Springwip/OrbitInk/wiki/Reader-features), [Controls](https://github.com/Springwip/OrbitInk/wiki/Controls), [SD Card Fonts](https://github.com/Springwip/OrbitInk/wiki/Sd-card-fonts), [File Transfer](https://github.com/Springwip/OrbitInk/wiki/Webserver), and [Troubleshooting](https://github.com/Springwip/OrbitInk/wiki/Troubleshooting). For touch gestures, see [Touch Navigation](https://github.com/Springwip/OrbitInk/wiki/Touch-navigation).
 
 - [OrbitInk User Guide](#orbitink-user-guide)
   - [1. Hardware Overview](#1-hardware-overview)
@@ -98,8 +98,8 @@ time of the last BookOrbit sync.
 The bar at the bottom holds the four main screens: **Home**, **[Books](#34-library-screen)**,
 **[BookOrbit](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-integration)** and **[Settings](#36-settings)**. The **…** button, or a swipe up,
 opens the Home menu with **In progress**, **My reading**, **Bookmarks and annotations** (once you
-have some), **[Files](#33-browse-files-screen)**, **[Transfers](#35-file-transfer-screen)**,
-**Plugins** (if any are installed) and **Sync history**.
+have some), **[Files](#33-browse-files-screen)**, **[Transfers](#35-file-transfer-screen)** and
+**Sync history**.
 
 #### Book details
 
@@ -137,10 +137,6 @@ account, your yearly goal. It needs **Track reading stats** (see [Settings](#364
 
 Swipe down from the top of the screen to open **Quick settings**: brightness and warmth,
 **Night mode**, **Touch lock**, sync and transfer, and a shortcut to Settings. **Done** closes it.
-
-To add extra services, enable **Settings > Services and extensions > Plugins**, then open
-the Home menu > **Plugins**. See [Plugins](https://github.com/Springwip/OrbitInk/wiki/Sd-plugins) for Plugin Hub, manual
-installation, sign-in, updates, and removal.
 
 ### 3.2 Reading Mode
 
@@ -253,7 +249,7 @@ three tabs. The 4 Plus shows them all in one scrolling list.
 | Group | Entries |
 | --- | --- |
 | **Reading** | Reading, Display, Controls, Reading statistics |
-| **Connections** | Wi-Fi, BookOrbit, Transfers, Services and extensions |
+| **Connections** | Wi-Fi, BookOrbit, Transfers, Services |
 | **System** | Language and time, Device, Storage, Update, Diagnostics, About |
 
 The exact choices can vary by device model and build.
@@ -427,7 +423,7 @@ This part covers the rest of Settings: the **System** group, **Reading statistic
 
 - **Transfers**: Opens the [File Transfer](#35-file-transfer-screen) screen.
 
-- **Services and extensions**: Holds **OPDS Servers** and **[Plugins](https://github.com/Springwip/OrbitInk/wiki/Sd-plugins)**.
+- **Services**: Holds **OPDS Servers**.
   - **OPDS Servers**: Manage one or more OPDS [(Open Publication Distribution System)](https://en.wikipedia.org/wiki/Open_Publication_Distribution_System) libraries (online book catalogs) for browsing and downloading books. See [OPDS Servers (Multiple Libraries)](#365-opds-servers-multiple-libraries) below.
 
 **Settings > Update** gathers the firmware entries on one page: the installed version, its
@@ -452,7 +448,7 @@ to the previous version.
 
 OrbitInk supports saving multiple OPDS servers and switching between them when browsing catalogs.
 
-1. Open **Settings > Services and extensions > OPDS Servers**.
+1. Open **Settings > Services > OPDS Servers**.
 
 2. Select **Add Server** to create a new entry, or select an existing server to edit it.
 

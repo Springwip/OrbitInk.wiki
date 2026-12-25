@@ -6,6 +6,7 @@ This document shows common issues and possible solutions while using the device 
 - [Connection Drops or Times Out](#connection-drops-or-times-out)
 - [Upload Fails](#upload-fails)
 - [Saved Password Not Working](#saved-password-not-working)
+- [Copy-Protected Book Does Not Open](#copy-protected-book-does-not-open)
 - [Device Information](#device-information)
 - [Sharing Settings for Support](#sharing-settings-for-support)
 - [Export Support Information](#export-support-information)
@@ -60,6 +61,16 @@ This document shows common issues and possible solutions while using the device 
 2. Choose **Forget** to remove the saved password
 3. Reconnect and enter the password again
 4. Choose to save the new password
+
+### Copy-Protected Book Does Not Open
+
+**Problem:** The reader says "This book is copy-protected"
+
+**Solutions:**
+
+- OrbitInk cannot open books locked by Adobe or Readium LCP protection, which many libraries use for
+  loans. Read them in the application of the library or the shop.
+- The file stays on the SD card. An EPUB without copy protection opens normally.
 
 ### Device Information
 

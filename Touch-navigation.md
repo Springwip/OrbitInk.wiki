@@ -46,7 +46,6 @@ Tap **…** on Home, or swipe up, to open the menu. It lists what the navigation
 - **Bookmarks and annotations**, if you have saved any
 - **Files** (or **Library**, when Swap Library/Files is on)
 - **Transfers**
-- **Plugins**, if any are installed
 - **Sync history**
 
 ## Going back
