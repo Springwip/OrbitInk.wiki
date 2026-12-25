@@ -86,7 +86,7 @@ Upon turning the device on for the first time, you will be placed on the **[Home
 
 | EEGO Reader A4 | Metalio E-Ink 4 Plus |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-home.png" alt="Home on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-home.png" alt="Home on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-home.png" alt="Home on the EEGO Reader A4 (simulator)" width="276"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-home.png" alt="Home on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
 
 *Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
 
@@ -105,7 +105,7 @@ have some), **[Files](#33-browse-files-screen)**, **[Transfers](#35-file-transfe
 
 | EEGO Reader A4 | Metalio E-Ink 4 Plus |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-book.png" alt="Book details on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-book.png" alt="Book details on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-book.png" alt="Book details on the EEGO Reader A4 (simulator)" width="276"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-book.png" alt="Book details on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
 
 *Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
 
@@ -119,7 +119,7 @@ other actions, such as **Mark finished**, **Rate**, **Reset book settings** or *
 
 | EEGO Reader A4 | Metalio E-Ink 4 Plus |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-my-reading.png" alt="My reading on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-my-reading.png" alt="My reading on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-my-reading.png" alt="My reading on the EEGO Reader A4 (simulator)" width="276"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-my-reading.png" alt="My reading on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
 
 *Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
 
@@ -131,7 +131,7 @@ account, your yearly goal. It needs **Track reading stats** (see [Settings](#364
 
 | EEGO Reader A4 | Metalio E-Ink 4 Plus |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-quick.png" alt="Quick settings on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-quick.png" alt="Quick settings on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-quick.png" alt="Quick settings on the EEGO Reader A4 (simulator)" width="276"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-quick.png" alt="Quick settings on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
 
 *Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
 
@@ -162,7 +162,7 @@ refresh after file changes or transfers.
 
 | EEGO Reader A4 | Metalio E-Ink 4 Plus |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-library.png" alt="The Library on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-library.png" alt="The Library on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-library.png" alt="The Library on the EEGO Reader A4 (simulator)" width="276"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-library.png" alt="The Library on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
 
 *Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
 
@@ -242,7 +242,7 @@ three tabs. The 4 Plus shows them all in one scrolling list.
 
 | EEGO Reader A4 | Metalio E-Ink 4 Plus |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-settings.png" alt="Settings on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-settings.png" alt="Settings on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-settings.png" alt="Settings on the EEGO Reader A4 (simulator)" width="276"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-settings.png" alt="Settings on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
 
 *Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
 
@@ -741,7 +741,7 @@ stays visible above it.
 
 | EEGO Reader A4 | Metalio E-Ink 4 Plus |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-reader-menu.png" alt="The Reader Menu on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-reader-menu.png" alt="The Reader Menu on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-reader-menu.png" alt="The Reader Menu on the EEGO Reader A4 (simulator)" width="276"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-reader-menu.png" alt="The Reader Menu on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
 
 *Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
 
@@ -761,7 +761,7 @@ book** on the 4 Plus) returns to Home.
 
 | EEGO Reader A4 | Metalio E-Ink 4 Plus |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-text.png" alt="The Text page on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-text.png" alt="The Text page on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-text.png" alt="The Text page on the EEGO Reader A4 (simulator)" width="276"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-text.png" alt="The Text page on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
 
 *Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
 

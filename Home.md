@@ -10,7 +10,7 @@ These guides follow [2.1.0-beta.8](https://github.com/Springwip/OrbitInk/release
 
 | EEGO Reader A4 | Metalio E-Ink 4 Plus |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-home.png" alt="Home on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-home.png" alt="Home on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-home.png" alt="Home on the EEGO Reader A4 (simulator)" width="276"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-home.png" alt="Home on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
 
 *Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
 

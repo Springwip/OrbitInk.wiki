@@ -386,14 +386,13 @@ For the full controls reference, see [Controls](https://github.com/Springwip/Orb
 
 ## BookOrbit Home
 
-Home has two pages. Clock and battery stay in the status bar.
+Home is one page. Clock and battery stay in the status bar.
 
 - **Home**: the current book with its progress, the other books you are reading, the week's reading time and the books you finished.
-- **Statistics**: this week's reading, your all-time totals, a year of reading with one square a day, and the highlight of the day from BookOrbit. The page is hidden while **Track reading stats** is off.
 
-On button devices, **Left** and **Right** turn pages, **Up** and **Down** move between the parts of the page, **Confirm** opens the selected one (the current book first, so one press resumes reading), and **Back** opens the menu. On touch devices, tap what you want to open, swipe left or right to change page, swipe up for the menu and down for Settings.
+On button devices, **Up** and **Down** move between the parts of the page, **Confirm** opens the selected one (the current book first, so one press resumes reading), and **Back** opens the menu. On touch devices, tap what you want to open, swipe up for the menu and down for Settings.
 
-The pages are fixed: Home cannot be customised. The [BookOrbit Home guide](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-home) describes them. A cover the device has not fetched yet comes with the next sync.
+The page is fixed: Home cannot be customised. The [BookOrbit Home guide](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-home) describes it. A cover the device has not fetched yet comes with the next sync.
 
-Opening Home never uses the network. With a BookOrbit account, the goal, the badge, the highlight of the day and reading from your other devices are refreshed by **Sync on Sleep**, or by **Sync** on the **BookOrbit** page. The line at the foot of Home shows when the last sync took place, and opens the sync history. Reading on the device counts on Home straight away, books you finish included in the goal; once a sync has sent that reading to BookOrbit, the next refresh shows the server's own numbers. Without an account, Home shows your own numbers.
+Opening Home never uses the network. With a BookOrbit account, the goal and reading from your other devices are refreshed by **Sync on Sleep**, or by **Sync** on the **BookOrbit** page. The line at the foot of Home shows when the last sync took place, and opens the sync history. Reading on the device counts on Home straight away, books you finish included in the goal; once a sync has sent that reading to BookOrbit, the next refresh shows the server's own numbers. Without an account, Home shows your own numbers.
 

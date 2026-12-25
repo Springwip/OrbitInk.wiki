@@ -6,7 +6,7 @@ This guide documents OrbitInk's BookOrbit features. A compatible BookOrbit serve
 
 You can resume a book from Home without a network connection. With a BookOrbit
 account, sync brings reading activity from your other devices to the reader.
-See the [Home guide](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-home) for navigation and the optional Statistics page.
+See the [Home guide](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-home) for navigation.
 
 ---
 
@@ -255,7 +255,7 @@ the sync history. Its **…** button leads to the account, the sync policy and t
 
 | EEGO Reader A4 | Metalio E-Ink 4 Plus |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-bookorbit.png" alt="The BookOrbit page on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-bookorbit.png" alt="The BookOrbit page on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-bookorbit.png" alt="The BookOrbit page on the EEGO Reader A4 (simulator)" width="276"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-bookorbit.png" alt="The BookOrbit page on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
 
 *Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
 
