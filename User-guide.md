@@ -921,11 +921,10 @@ For network, upload, and settings problems, see [Troubleshooting](https://github
 
 **Reporting a bug or crash:** If something goes wrong, note what you were doing. After a crash, OrbitInk shows a **System Crash** screen and saves a report to the SD card. Look for `crash_report.txt` in the top (root) folder of the SD card and keep it with your notes. Press **Back** (or tap the screen) to leave the crash screen. You can also open **Settings > About** and choose **Export** to save a settings summary you can share; nothing is uploaded. See [Export Support Information](https://github.com/Springwip/OrbitInk/wiki/Troubleshooting#export-support-information).
 
-**If the device keeps restarting (a "bootloop"):**
+**If the device keeps restarting (a "bootloop"):** wait for a moment. After three crashes in a row, OrbitInk opens the rescue mode by itself: a screen where you pick a firmware file (`.bin`) from the SD card. It never changes the firmware on its own.
 
-1. Press and release the **Reset** button.
-2. Right after, press and hold the **Back** button and the **Power** button. This skips reopening your last book and goes to the **Home** screen.
+You can also open the rescue mode yourself: with the reader off or asleep, hold **Up** and press **Power**, or keep **Up** and **Power** held while the reader restarts.
 
-**If the Home screen also fails**, the saved settings or cache may be damaged. Turn the device off, put the SD card in a computer, and delete the `.orbitink` folder on the SD card. This resets settings, reading progress, bookmarks, and caches (see [Data and Cache](https://github.com/Springwip/OrbitInk/wiki/Data-cache)). To lose less, delete only `crossink-settings.json`, `settings.json`, `state.json`, or the `epub_*` folders inside `.orbitink/`.
+**If the reader still does not start normally**, the saved settings or cache may be damaged. Turn the device off, put the SD card in a computer, and delete the `.orbitink` folder on the SD card. This resets settings, reading progress, bookmarks, and caches (see [Data and Cache](https://github.com/Springwip/OrbitInk/wiki/Data-cache)). To lose less, delete only `crossink-settings.json`, `settings.json`, `state.json`, or the `epub_*` folders inside `.orbitink/`.
 
-**If a firmware update went wrong:** Put a working `firmware.bin` on the root of the SD card, turn the device off, then hold **Power** and **Up** while turning it on. OrbitInk opens a screen where you pick the `.bin` file to install. You can also reflash over USB; see [Installation](https://github.com/Springwip/OrbitInk/blob/develop/docs/installation.md).
+**If a firmware update went wrong:** Put a working `firmware.bin` on the root of the SD card, then open the rescue mode as described above and pick the file. You can also reflash over USB; see [Installation](https://github.com/Springwip/OrbitInk/blob/develop/docs/installation.md).
