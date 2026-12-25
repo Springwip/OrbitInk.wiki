@@ -31,10 +31,10 @@ OrbitInk can prepare them. That is normal. It is just catching up.
 
 ## How to change it
 
-For all books: open **Settings > Reader > Indexing Method** and choose
+For all books: open **Settings > Reading > Page > Indexing Method** and choose
 **Incremental** or **Full Section**.
 
-For one book only: open the Reader Menu, choose the **Settings** tab, then
+For one book only: open the Reader Menu, choose **More actions > Book maintenance**, then
 **Indexing Method**. The choice is saved with that book and does not affect
 your other books.
 

@@ -176,7 +176,7 @@ EEGO A4, which uses scalable fonts. The reader
 checks the family name, file names, and file contents before accepting an upload.
 See [SD Card Fonts](https://github.com/Springwip/OrbitInk/wiki/Sd-card-fonts) and [Scalable Fonts](https://github.com/Springwip/OrbitInk/wiki/Scalable-fonts).
 
-Installed fonts appear in **Settings > Reader > Font Options > Font Family**.
+Installed fonts appear in **Settings > Reading > Text > Font Family**.
 If one is missing, leave and reopen Settings, or restart the reader.
 
 ## Security Notes

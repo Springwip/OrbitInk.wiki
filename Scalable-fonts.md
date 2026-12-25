@@ -19,7 +19,7 @@ Bitter stays in the font list as a built-in choice.
    `Bitter-BoldItalic.ttf` (the hidden `/.fonts/Bitter/` location works too). The
    pack also holds the font licence (`OFL.txt`). You can also upload the four
    files into a family named `Bitter` from the **Fonts** tab of the web interface.
-3. Choose **Bitter** under **Settings > Reader > Font Options > Font Family**, or
+3. Choose **Bitter** under **Settings > Reading > Text > Font Family**, or
    from the font picker while reading.
 
 Nothing is downloaded automatically and no network is needed. If the pack is
@@ -36,7 +36,7 @@ card while you turn pages.
    `/fonts/My Font/`. The hidden `/.fonts/My Font/` location works too.
 2. If you copied the files using a computer, put the SD card back and restart the
    reader so it finds them.
-3. Choose the family from **Settings > Reader > Font Options > Font Family**, or
+3. Choose the family from **Settings > Reading > Text > Font Family**, or
    from the font picker while reading.
 
 You can also upload `.ttf` or `.otf` files through the **Fonts** tab in the reader's web
@@ -56,8 +56,8 @@ scalable fonts and `.cpfont` files in separate family folders.
 
 ## Adjust the appearance
 
-After selecting a custom `.ttf` or `.otf` family, open **TTF Rendering** under
-**Settings > Reader > Font Options**, or from the in-book font menu. These
+After selecting a custom `.ttf` or `.otf` family, open **Font rendering** under
+**Settings > Reading > Text**, or from the in-book font menu. These
 controls (such as **Hinting**, **Weight**, **Slant**, and **Stem Darkening**)
 adjust how the letters look on the e-ink screen. Changes to a family apply to
 all its styles and are remembered for that family. **Reset TTF Defaults** undoes
@@ -84,7 +84,7 @@ font, it may use a fallback font instead.
 ## Fonts embedded in EPUBs
 
 Open a book, then open
-the reader menu → Layout → Publisher fonts:
+the reader menu → Text → Text options → Publisher fonts:
 
 - **Off**: Use your selected reading font instead of the book's embedded fonts.
 - **Ignore Body Font** (default): Use your selected reading font instead of the

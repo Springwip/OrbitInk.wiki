@@ -4,11 +4,16 @@ The **Controls** menu lets you decide what each button does and what each tap
 and swipe does while you read. You do not need to change
 anything to start reading. The defaults work for most people.
 
-To open it, go to **Settings > Controls**. On the EEGO A4 it holds **Power
-Button**, **Side Buttons** (the two page buttons), **Quick Actions** and **Taps &
-Gestures**.
+To open it, go to **Settings > Controls**. On the EEGO A4 it holds **Home
+Button**, **Power Button**, **Side Buttons** (the two page buttons), **Quick
+Actions**, **Taps & Gestures** and **Disable Touchscreen**.
 
 ## Settings Menu Layout
+
+### Home Button
+
+The key under the screen has a **Tap**, a **Double Tap** and a **Long-press** action
+while you read.
 
 ### Power Button
 

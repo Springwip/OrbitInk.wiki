@@ -18,7 +18,7 @@ This guide covers day-to-day device use. Your books, settings, and reading progr
     - [3.5.1 Calibre Wireless Transfers](#351-calibre-wireless-transfers)
     - [3.6 Settings](#36-settings)
       - [3.6.1 Display](#361-display)
-      - [3.6.2 Reader](#362-reader)
+      - [3.6.2 Reading](#362-reading)
       - [3.6.3 Controls](#363-controls)
       - [3.6.4 System](#364-system)
       - [3.6.5 OPDS Servers (Multiple Libraries)](#365-opds-servers-multiple-libraries)
@@ -53,7 +53,8 @@ This guide covers day-to-day device use. Your books, settings, and reading progr
 ### Button Layout
 
 The EEGO A4 has a touchscreen, a **Power** button and two page buttons on the
-side. This guide calls the page buttons **Up** and **Down** (they act as
+side. The Metalio E-Ink 4 Plus is experimental: this guide shows its screens as the
+simulator draws them, and nothing here was checked on a real one yet. This guide calls the page buttons **Up** and **Down** (they act as
 **Left**/**Up** and **Right**/**Down** in menus and turn pages in the reader).
 
 Button layout can be customized in **Settings > Controls**.
@@ -62,7 +63,7 @@ Button layout can be customized in **Settings > Controls**.
 
 Press the **Power** and **Down** buttons at the same time to take a screenshot. It is saved as a `.bmp` image in the `screenshots` folder on the SD card.
 
-You can also open the Reader Menu while reading, go to the **Bookmarks** tab, and choose **Take Screenshot**, or assign **Screenshot** to a Power button action.
+You can also open the Reader Menu while reading, tap **More actions**, and choose **Take Screenshot**, or assign **Screenshot** to a Power button action.
 
 ---
 
@@ -87,10 +88,62 @@ Upon turning the device on for the first time, you will be placed on the **[Home
 
 ### 3.1 Home Screen
 
-The Home screen is the main menu. It shows the book you are reading and these entries: **[Browse Files](#33-browse-files-screen)**, **[Library](#34-library-screen)**, **OPDS Browser** (once you have added an OPDS server), **Reading Stats** and **Bookmarks**/**Clippings** (when there is something to show), **[File Transfer](#35-file-transfer-screen)**, and **[Settings](#36-settings)**. To start reading, see **[Reading Mode](#4-reading-mode)**.
+| EEGO Reader A4 | Metalio E-Ink 4 Plus |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-home.png" alt="Home on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-home.png" alt="Home on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
 
-To add extra services, enable **Settings > System > Plugins**, then open
-**Home > Plugins**. See [Plugins](https://github.com/Springwip/OrbitInk/wiki/Sd-plugins) for Plugin Hub, manual
+*Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
+
+Home shows the book you are reading, with its chapter, its progress and **Resume**, then your
+other current books, your reading time this week and the books you finished. **View all** lists
+every book in progress and **Details** opens [My reading](#my-reading). The last line gives the
+time of the last BookOrbit sync.
+
+The bar at the bottom holds the four main screens: **Home**, **[Books](#34-library-screen)**,
+**[BookOrbit](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-integration)** and **[Settings](#36-settings)**. The **…** button, or a swipe up,
+opens the Home menu with **In progress**, **My reading**, **Bookmarks and annotations** (once you
+have some), **[Files](#33-browse-files-screen)**, **[Transfers](#35-file-transfer-screen)**,
+**Plugins** (if any are installed) and **Sync history**.
+
+#### Book details
+
+| EEGO Reader A4 | Metalio E-Ink 4 Plus |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-book.png" alt="Book details on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-book.png" alt="Book details on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+
+*Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
+
+Choosing a book opens its page: cover, author, series, progress and synopsis, with one main
+button. It reads **Start reading**, **Resume** or **Read again** for a book on the reader, and
+**Download and read** for a book still on your BookOrbit server. Further down you find your
+reading time, the time left and the other volumes of the series. The **…** button holds the
+other actions, such as **Mark finished**, **Rate**, **Reset book settings** or **Delete file**.
+
+#### My reading
+
+| EEGO Reader A4 | Metalio E-Ink 4 Plus |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-my-reading.png" alt="My reading on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-my-reading.png" alt="My reading on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+
+*Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
+
+**My reading** has three tabs, **Week**, **Month** and **Year**, with your reading time and a
+chart, then the current book, your all-time totals, your recent activity and, with a BookOrbit
+account, your yearly goal. It needs **Track reading stats** (see [Settings](#364-system)).
+
+#### Quick settings
+
+| EEGO Reader A4 | Metalio E-Ink 4 Plus |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-quick.png" alt="Quick settings on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-quick.png" alt="Quick settings on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+
+*Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
+
+Swipe down from the top of the screen to open **Quick settings**: brightness and warmth,
+**Night mode**, **Touch lock**, sync and transfer, and a shortcut to Settings. **Done** closes it.
+
+To add extra services, enable **Settings > Services and extensions > Plugins**, then open
+the Home menu > **Plugins**. See [Plugins](https://github.com/Springwip/OrbitInk/wiki/Sd-plugins) for Plugin Hub, manual
 installation, sign-in, updates, and removal.
 
 ### 3.2 Reading Mode
@@ -99,7 +152,7 @@ See [Reading Mode](#4-reading-mode) below for more information.
 
 ### 3.3 Browse Files Screen
 
-The Browse Files screen lets you look through the folders on the SD card. The full path to the current folder is shown at the top of the screen. File extensions are shown next to each filename, and folders are shown in brackets (for example `[folder-name]`). Folders and files that start with a dot are hidden; to show them, turn on **Settings > System > Files & Cache > Show Hidden Files**.
+The Browse Files screen lets you look through the folders on the SD card. The full path to the current folder is shown at the top of the screen. File extensions are shown next to each filename, and folders are shown in brackets (for example `[folder-name]`). Folders and files that start with a dot are hidden; to show them, turn on **Settings > Storage > Show Hidden Files**.
 
 - **Navigate List:** Use **Left** (or **Up**), or **Right** (or **Down**) to move the selection cursor up and down through folders and books. You can also long-press these buttons to scroll a full page up or down.
 - **Open Selection:** Press **Confirm** to open a folder or start reading a selected book. Selecting a `.bmp` file will open the image viewer.
@@ -107,7 +160,7 @@ The Browse Files screen lets you look through the folders on the SD card. The fu
 - **Select Several Items:** Tap the check mark in the heading, or choose **Select** in a file or folder's action menu. Tap rows to tick them (folders do not open while selecting); **All** ticks every item of the folder. **Move** opens a folder picker: browse to the destination and tap **Move here**. **Delete** asks first, with **Cancel** focused. With buttons, **Confirm** ticks the focused row and holding **Confirm** opens Move, Delete, All and Cancel selection. **Back** leaves the selection.
   - Each book moves with its reading position, statistics, bookmarks, clippings, BookOrbit link and Library series. A folder moves book by book into a folder of the same name, which is then removed once empty: if the reader turns off midway, every book is in one of the two folders, and the same move finishes the job.
   - Hidden items (names starting with a dot) and the card's system folders are never selected or used as a destination, even with **Show Hidden Files** on. An item whose name already exists at the destination stays where it is, and so does a folder that would put a book deeper than the five folder levels the Library reads. When a folder is selected, the delete confirmation gives the number of books inside. The result says how many items were moved or deleted, and why any stayed.
-- **Book Actions:** EPUB files can also show options such as **Delete Cache**, **Mark Finished**, and **Track Reading Stats** from the same action menu. Turning tracking off for a book keeps its saved stats; it only stops new tracking for that book. Other actions in the menu include renaming and, for books, sending to another nearby reader.
+- **Book Actions:** EPUB files can also show options such as **Delete Cache**, **Mark Finished**, and **Track reading stats** from the same action menu. Turning tracking off for a book keeps its saved stats; it only stops new tracking for that book. Other actions in the menu include renaming and, for books, sending to another nearby reader.
 
 ### 3.4 Library Screen
 
@@ -115,33 +168,44 @@ The Browse Files screen lets you look through the folders on the SD card. The fu
 The first visit reads the card to build the list; later visits reuse it and
 refresh after file changes or transfers.
 
-- **Find a book:** Use **Search** to filter by title or author. With **Use Book
+| EEGO Reader A4 | Metalio E-Ink 4 Plus |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-library.png" alt="The Library on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-library.png" alt="The Library on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+
+*Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
+
+The three tabs show **All** (series stacked, with the other books), **Books** (every volume on its
+own) or **Series**. The line below sets the order, filters by status (**To read**, **In
+progress**, **Finished**) and switches between covers and a list. A page holds four covers on the
+EEGO A4 and six on the 4 Plus.
+
+- **Find a book:** Use the magnifier to filter by title or author. With **Use Book
   Metadata** off, books are shown and searched by filename instead.
-- **Sort:** Choose **Date Added**, **Title**, **Author (Last Name)**, **Author
-  (First Name)**, **Recently Opened**, **Series**, or **Genre**. You can reverse
-  the sort order. **Recently Opened** shows only your saved reading history,
+- **Sort:** Choose **Date Added**, **Title**, **Author last name**, **Author
+  first name**, **Last opened**, **Series**, or **Genre**. You can reverse
+  the sort order. **Last opened** shows only your saved reading history,
   rather than every book on the card.
-- **Buttons:** Use **Up/Down** to select a book and **Confirm** to open it. Hold
-  **Confirm** for book actions. **Left** opens Sort; **Right** opens the menu
-  containing **Search**, **Settings**, and **Refresh Library**.
-- **Touch:** Tap a book to open it, hold it for book actions, and swipe to scroll.
-  Use the search, settings, refresh, and sort controls at the top.
-- **Library Settings:** Open Library's **Settings** to choose embedded EPUB
+- **Buttons:** Use **Up/Down** to select a book and **Confirm** to open its details. Hold
+  **Confirm** for book actions.
+- **Touch:** Tap a book to open its details, hold it for book actions, and swipe or use the
+  arrows to change page.
+- **Library settings:** Open **…** > **Library settings** to choose embedded EPUB
   book titles and authors or filenames, compact or expanded rows, and a list or cover grid
   for **Recently Opened View**. You can also hide finished books, show series
   and genre, and filter which book formats appear.
 - **Series:** With series shown, the volumes of a series sit in one stack. Open
-  it to see the volumes in reading order, each with its own play button.
+  it to see the volumes in reading order. A number missing between two volumes has its own
+  row, which offers to look for it in the catalog.
   **Continue the series** opens the first volume not yet finished: the button
   reads **Start volume N** while that volume has never been opened, and
   **Resume volume N** once it has a reading position.
 - **Book actions:** EPUB books can offer **Reading Stats** without
   opening the book, when tracking is enabled for the device and that book.
   The action menu also includes book-specific controls such as **Mark Finished**
-  and **Track Reading Stats** where supported.
+  and **Track reading stats** where supported.
 
-If files were changed externally while the reader stayed on, use **Refresh
-Library** to scan the card again. **Date Added** uses the file's creation time
+If files were changed externally while the reader stayed on, use **…** > **Rescan
+library** to scan the card again. **Date Added** uses the file's creation time
 when available, so a copy tool that preserves old timestamps may affect its
 order.
 
@@ -162,7 +226,7 @@ Download links for files already on the device are available in the web interfac
 A **Wi-Fi signal strength indicator** is displayed on-screen during joined-network web server sessions.
 
 The **KOReader Sync** section syncs with your sync server account (set up in
-**Settings > System > KOReader Sync**): **Sync Books** syncs progress, reading
+**Settings > Services and extensions > KOReader Sync**): **Sync Books** syncs progress, reading
 stats, and clippings for every book, while **Sync Reading Stats** and **Sync
 Clippings** upload only that data. The last two appear when that data is turned
 on under **What to Sync**. See [Reading Stats Sync](https://github.com/Springwip/OrbitInk/wiki/Reading-stats-sync#ways-to-sync).
@@ -192,8 +256,22 @@ OrbitInk supports sending books from Calibre using the CrossPoint Reader device 
 
 ### 3.6 Settings
 
-The Settings screen groups options by purpose. The exact choices can vary by
-device model and build.
+Settings has fourteen entries in three groups. The EEGO A4 shows one group at a time, under
+three tabs. The 4 Plus shows them all in one scrolling list.
+
+| EEGO Reader A4 | Metalio E-Ink 4 Plus |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-settings.png" alt="Settings on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-settings.png" alt="Settings on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+
+*Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
+
+| Group | Entries |
+| --- | --- |
+| **Reading** | Reading, Display, Controls, Reading statistics |
+| **Connections** | Wi-Fi, BookOrbit, Transfers, Services and extensions |
+| **System** | Language and time, Device, Storage, Update, Diagnostics, About |
+
+The exact choices can vary by device model and build.
 
 #### 3.6.1 Display
 
@@ -202,9 +280,7 @@ device model and build.
 - **Frontlight** (devices with a frontlight): Opens **Restore Light on Wake** and, on devices with a real-time clock, a daily **Frontlight Schedule**.
   - **Restore Light on Wake**: When on, a frontlight that was on before sleep turns back on when the device wakes. If the light was off before sleep, a complete schedule can still decide whether it turns on.
   - **Frontlight Schedule**: Turn on the daily schedule, then set **Start** and **End** in local time, in one-minute steps. The schedule includes the Start time and excludes the End time, and it can cross midnight (for example, 9:00 PM to 7:00 AM). Start and End must both be set and different; otherwise the schedule does nothing.
-  - The schedule is checked when the device starts or wakes, not while it is already awake. **Restore Light on Wake** takes precedence when the light was on before sleep. Set the device's time and time zone under **Settings > System > Device** so the schedule uses the right clock. An unset time shows as `--`; saved times are kept for when you turn the schedule back on.
-
-- **Status Bar**: Choose what the bar at the top of menus and the Library shows. It has a left, center, and right slot. Clock and Date need a device with a real-time clock. **Battery** sets how the battery appears: "Icon + %" (default), "Icon Only", or "% Only", and **Status Bar Text Size** sets the text size. Reading bars are set separately under **Status Bars** in the Reader settings.
+  - The schedule is checked when the device starts or wakes, not while it is already awake. **Restore Light on Wake** takes precedence when the light was on before sleep. Set the device's time and time zone under **Settings > Language and time** so the schedule uses the right clock. An unset time shows as `--`; saved times are kept for when you turn the schedule back on.
 
 - **Screen Calibration**: If the edge of the screen looks cut off by the bezel, adjust each edge until the border is fully visible. When you hide more than the default border, every screen moves inside the visible area with its usual layout, and a touch on the hidden border counts as a touch on the nearest visible edge. **Reset to Defaults** undoes your changes.
 
@@ -212,13 +288,13 @@ device model and build.
 
 - **Dark Mode**: Show the screen with inverted colors (light text on a dark background).
 
-- **Swap Library/Files**: The navigation bar's **Library** tab becomes **Files** and opens
+- **Swap Library/Files**: The navigation bar's **Books** tab becomes **Files** and opens
   **Browse Files**, which keeps the bar; tapping **Files** again goes back to the card's
   first folder. The Home menu then offers **Library** in its place, as a page with a back
   arrow and no navigation bar.
 
-  The Home screen and menus always use the OrbitInk (BookOrbit) look: Home as pages of
-  tiles, modeled on BookOrbit's dashboard (see **[BookOrbit Home](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-home)**).
+  The Home screen and menus always use the OrbitInk (BookOrbit) look: Home as two
+  pages, your books and your statistics (see **[BookOrbit Home](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-home)**).
   The Classic, Lyra and Minimal themes were removed, like Dashboard, Lyra Extended, Lyra
   Carousel, Cover Grid and RoundedRaff before them: a device that used one switches to
   OrbitInk at the next start, and every other setting is kept. The **Minimal** and
@@ -226,17 +302,17 @@ device model and build.
 
 - **UI Scale**: **Small** or **Large** menus and text.
 
-Library display and filtering options are in **Library > Settings**; see [Library Screen](#34-library-screen).
+Library display and filtering options are in the Library, under **…** > **Library settings**; see [Library Screen](#34-library-screen).
 
 > [!NOTE]
 > A battery charging indicator is shown on the battery icon whenever the device is actively charging.
 
-#### 3.6.2 Reader
+#### 3.6.2 Reading
 
-**Global settings and individual books:** Choices under **Settings > Reader**
+**Global settings and individual books:** Choices under **Settings > Reading**
 are the defaults for your EPUB books. Layout choices such as font family, font
-size, and margins can be saved for one book from the in-book **Font** and
-**Layout** tabs. A saved book choice takes precedence over the matching global
+size, and margins can be saved for one book from the Reader Menu's **Text** page and
+from **More actions**. A saved book choice takes precedence over the matching global
 setting; choices you have not changed for that book still follow the global defaults.
 For example, a book with its own font size can still pick up a later change to
 your global margins. If you open global settings through the pull-down panel
@@ -244,40 +320,39 @@ on a touch reader, inherited font and layout changes also apply to the open
 book when you return. **Dark Mode** and **Stable Page Numbers** are global
 settings.
 
-If a global change does not affect one EPUB, open its Reader Menu **Settings**
-tab and choose **Reset Book Reader Settings**, or use the book action menu in
+If a global change does not affect one EPUB, open its Reader Menu, then **More actions >
+Book maintenance > Reset book settings**, or use the book action menu in
 **Browse Files** or **Library**. This removes that book's saved reader choices
 so it follows the current global defaults again; it keeps reading progress,
 bookmarks, clippings, and stats, and does not reset your other books or global
 settings. Older saved books may need this reset before they can inherit
-individual global changes. **Delete Book Cache** does not reset these choices.
+individual global changes. **Clear book cache** does not reset these choices.
 
-- **Font Options**: Opens a submenu with the font and text spacing choices:
+- **Text**: Opens a submenu with the font and text spacing choices:
   - **Font Family**: The font used for reading. "Lexend Deca" (default) and "Bitter" are built in (on the EEGO A4 and Metalio, Bitter needs the Bitter pack on the SD card, see [Scalable fonts](https://github.com/Springwip/OrbitInk/wiki/Scalable-fonts#bitter-resource-pack); without it the text shows in Lexend Deca); fonts you add to the SD card appear here too (see [Custom Fonts](#39-custom-fonts-sd-card)).
   - **Font Size**: Every whole point size from **8-22 pt** (scalable fonts); see [Scalable Fonts](https://github.com/Springwip/OrbitInk/wiki/Scalable-fonts). The default is 14 pt.
-  - **TTF Rendering**: Fine-tune how TrueType fonts are drawn.
-  - **Dictionary Font** and **Dictionary Font Size** (when a dictionary is installed): The font used in word lookups. The default is to use the reader font.
+  - **Font rendering**: Fine-tune how TrueType fonts are drawn.
   - **Line Spacing**: The gap between lines, as a percentage from 70% to 200% (default 100%).
-  - **Word Spacing**: In EPUB books, a slider from -4 (tighter) to +4 (wider) with a live preview; 0 is normal. You can also reach it in the Reader Menu under **Font > Line/Word Spacing**. Changing it reflows the current book, so page positions may change.
-  - **Character Spacing**: A slider from -5 (tighter) to +5 (wider) with a live preview; 0 is normal. It is also in the Reader Menu under **Font > Reader Font**.
-  - **Text Anti-Aliasing**: Smooths the edges of text using shades of gray.
+  - **Word Spacing**: In EPUB books, a slider from -4 (tighter) to +4 (wider) with a live preview; 0 is normal. You can also reach it in the Reader Menu under **Text > Text options > Line/Word Spacing**. Changing it reflows the current book, so page positions may change.
+  - **Character Spacing**: A slider from -5 (tighter) to +5 (wider) with a live preview; 0 is normal. It is also in the Reader Menu under **Text > Text options**.
+  - **Text smoothing**: Smooths the edges of text using shades of gray.
   - **Download Fonts**: Download font families over Wi-Fi. **Download Font Size Range** sets which sizes are downloaded to save space (8-12pt, 10-16pt, 14-20pt, or 8-20pt).
 
-- **Page Layout**: Opens a submenu with these choices:
+- **Page**: Opens a submenu with these choices:
   - **Orientation**: How the screen is turned while reading: "Portrait" (default), "Landscape CW", "Portrait 180°", or "Landscape CCW".
   - **Screen Margins**: Opens **Top/Bottom** and **Left/Right** sliders. Each goes from 5 to 150 pixels with a live preview (default 5).
   - **Paragraph Alignment**: "Justify" (default), "Left", "Center", "Right", or "Book's Style".
   - **Hyphenation**: Whether long words are split with a hyphen at the end of a line. The default is OFF. Korean text wraps at spaces when OFF; when ON, a Korean word may also split at a line end without a hyphen. **Hyphenation Packs** installs per-language rules from Wi-Fi or SD, including compatible packs outside the download catalog. See [Hyphenation packs](https://github.com/Springwip/OrbitInk/blob/develop/docs/languages.md#hyphenation-packs).
-  - **Extra Paragraph Spacing**: ON (default) adds vertical space between paragraphs. OFF removes it and shows the book's first-line indentation when it has one.
-  - **Force Paragraph Indents**: Indents every paragraph, whatever the book's own formatting; see [Reader Features](https://github.com/Springwip/OrbitInk/wiki/Reader-features#force-paragraph-indents).
+  - **Paragraph spacing**: ON (default) adds vertical space between paragraphs. OFF removes it and shows the book's first-line indentation when it has one.
+  - **Paragraph indents**: Indents every paragraph, whatever the book's own formatting; see [Reader Features](https://github.com/Springwip/OrbitInk/wiki/Reader-features#force-paragraph-indents).
 
-- **Publisher Page Numbers**: Show page numbers supplied by the EPUB when the book includes them. This reserves 5 pixels of left margin for the numbers, which is only noticeable when your left/right margin is 5. If a page has no publisher page number, your margins may look uneven.
+  - **Publisher styles**, **Images** (including **Display (B&W)**) and **Indexing Method**: See [Reader Features](https://github.com/Springwip/OrbitInk/wiki/Reader-features) for what they do. **Focus Reading** and **Guide dots** are in **Text**.
 
-- **Embedded Style**, **Images** (including **Display (B&W)**), **Focus Reading**, **Guide Dots**, **Dictionary**, and **Indexing Method** are also in the Reader settings. See [Reader Features](https://github.com/Springwip/OrbitInk/wiki/Reader-features) for what they do, including the [Focus Reading](https://github.com/Springwip/OrbitInk/wiki/Reader-features#focus-reading) guide.
+- **Dictionaries**: Choose the **Dictionary**, and the **Dictionary Font** and **Dictionary Font Size** used in word lookups (when a dictionary is installed). The default is to use the reader font.
 
-- **Disable Touchscreen** (touch devices): Block screen-touch input while a book is open, while leaving touch available in reader menus so you can turn it back on. On EEGO, restarting the device also re-enables the touchscreen automatically. To disable only touch page turns, use **Next Page** and **Previous Page** in **Settings > Controls > Taps & Gestures**.
+- **Reading information**: Holds **Status bar**, described below, and **Publisher Page Numbers**, which shows the page numbers supplied by the EPUB when the book includes them. This reserves 5 pixels of left margin for the numbers, which is only noticeable when your left/right margin is 5. If a page has no publisher page number, your margins may look uneven.
 
-- **Status Bars**: Set up the bars shown while reading. Open **Settings > Reader > Status Bars**, or the Reader Menu's **Settings** tab > **Status Bars**. A preview shows the result at its reading position.
+- **Status bar**: Set up the bars shown while reading. Open **Settings > Reading > Reading information > Status bar**, or the Reader Menu's **More actions** > **Status bar**. A preview shows the result at its reading position.
   - **Top Status Bar** and **Bottom Status Bar** (EPUB and TXT): Each has three left slots, one center slot, and three right slots. Fill a slot with any of: Clock and Date (devices with a clock), Battery, Time Left (book or chapter), Chapter Page Count (for example 5/25; it changes with font size and margins), Stable Page Numbers (needs page reference information in the EPUB; see [Stable Page Numbers](https://github.com/Springwip/OrbitInk/wiki/Reader-features#stable-page-numbers)), Book Progress Percentage, Title (book or chapter), or Empty.
   - **Battery**: Show the battery as "Icon + %" (default), "Icon Only", or "% Only".
   - **Percentage Format**: Show book progress as `10%` (default), `10.1%`, or `10.12%`.
@@ -290,12 +365,12 @@ in **Settings > Controls > Taps & Gestures**), tap the status-bar area while
 reading to show or hide the entire status bar for the current reading session.
 This tap is available while reader touch input is enabled. The quick
 toggle does not change the page layout or page breaks; tap the same status-bar
-region again to restore a hidden bar. Use **Status Bars** to choose
+region again to restore a hidden bar. Use **Status bar** to choose
 which status-bar items are shown.
 
 #### 3.6.3 Controls
 
-On the EEGO A4 the entries are **Power Button**, **Side Buttons**, **Quick Actions** and **Taps & Gestures**. For the full reference, see [Controls](https://github.com/Springwip/OrbitInk/wiki/Controls).
+On the EEGO A4 the entries are **Home Button**, **Power Button**, **Side Buttons**, **Quick Actions**, **Taps & Gestures** and **Disable Touchscreen**. For the full reference, see [Controls](https://github.com/Springwip/OrbitInk/wiki/Controls).
 
 - **Power Button**: Set what a short press and a long press (about 0.4 seconds) of the Power button do. On supported devices you can also set the **Power + Up Combo** shortcut. Available actions include:
   - "Ignore" (default short-press action) - Do nothing for this press length
@@ -314,6 +389,8 @@ On the EEGO A4 the entries are **Power Button**, **Side Buttons**, **Quick Actio
   - **Long-press Menu** (default **Off**): the action for holding **Confirm** (the menu button). Choose any of the shortcut actions above, such as **Sync Book** or **Library**.
 
 - **Side Buttons**: Assign a **Short-press** and **Long-press** action separately for **Left/Up** and **Right/Down** while reading. Choose page or chapter turns, font-size changes, **Rotate Page CCW**, **Rotate Page CW**, **Rotate Page 180°**, or other shortcuts. Set an action to **Ignore** to leave that press unassigned. **Orientation Aware** and the **Up + Down Combo** shortcut are also here on supported devices. Rotation and font-size actions apply to EPUB and TXT text.
+
+- **Disable Touchscreen**: Block screen-touch input while a book is open, while leaving touch available in reader menus so you can turn it back on. On EEGO, restarting the device also re-enables the touchscreen automatically. To disable only touch page turns, use **Next Page** and **Previous Page** in **Taps & Gestures**.
 
 - **Quick Actions**: Pick a small menu of up to five actions and a shortcut that opens it; see [Quick Actions](https://github.com/Springwip/OrbitInk/wiki/Controls#quick-actions-triggers).
 
@@ -343,24 +420,35 @@ On the EEGO A4 the entries are **Power Button**, **Side Buttons**, **Quick Actio
 
 #### 3.6.4 System
 
-- **Device**: Opens a submenu with **Device Name**, **Time to Sleep**, **Custom Boot Screen**, **Language**, **Keyboard layouts**, and, on devices with a scalable-font reader, **UI Fallback Font**. Devices with a real-time clock also show **Clock Format**, **Time Zone** (the clock follows summer time by itself; **Manual** keeps a fixed offset), **Clock UTC Offset** (read-only while a time zone is chosen), **Date Format** (**By language** by default: "Dec 13, 2026" in English, "13 déc. 2026" in French), **Date Separator**, and **Sync Date/Time**.
+This part covers the rest of Settings: the **System** group, **Reading statistics** and the
+**Connections** group.
+
+- **Device**: Holds **Device Name**, **Time to Sleep** and **Custom Boot Screen**.
   - **Device Name**: The name BookOrbit, KOReader sync and nearby transfers see. Left empty, a fresh installation uses "OrbitInk EEGO A4" ("OrbitInk Metalio" on the Metalio); a reader updated from an earlier version keeps its former default name, "Crossink EEGO A4", so BookOrbit still recognizes it.
   - **Time to Sleep**: How long the device stays idle before it goes to sleep on its own, in minutes, or **Never**.
   - **Custom Boot Screen**: On by default. When it is off, OrbitInk shows the standard logo at startup and keeps the current sleep screen visible when you wake it with the Power button, even if a custom image or boot-screen folder is set up. Turning it off does not delete your image or folders; turn it back on to use them again. See [Boot Screen](#38-boot-screen).
+
+- **Language and time**: Holds **Language**, **Keyboard Layouts**, **UI Fallback Font** and, on devices with a real-time clock, **Clock Format**, **Time Zone** (the clock follows summer time by itself; **Manual** keeps a fixed offset), **Clock UTC Offset** (read-only while a time zone is chosen), **Date Format** (**By language** by default: "Dec 13, 2026" in English, "13 déc. 2026" in French), **Date Separator**, and **Sync Date/Time**.
+  - **Language**: Set the menu language: English or French.
   - **UI Fallback Font**: Fill characters missing from the built-in font throughout menus, filenames, and other interface text. Put one static regular `.ttf` or `.otf` font, plus optional bold, in a family folder under `/.orbitink/languages/fonts/`. Supported characters and your reading font stay unchanged. See [UI fallback fonts](https://github.com/Springwip/OrbitInk/blob/develop/docs/languages.md#add-missing-characters-with-ui-fallback-font).
 
-- **Files & Cache**: **Show Hidden Files**, **Hide File Extension**, **File Browser Display** (1 or 2 lines per file), **Clear Finished Books from History**, **Move Finished Books to Read Folder**, and **Clear Reading Cache** (frees space and fixes books that look wrong; your progress and bookmarks are kept).
+- **Storage**: **Show Hidden Files**, **Hide File Extension**, **File Browser Display** (1 or 2 lines per file), **Clear Finished Books from History**, **Move Finished Books to Read Folder**, **Clear Reading Cache** (frees space and fixes books that look wrong; your progress and bookmarks are kept), **Caches of Removed Books** and **Settings Backups**.
 
-- **Reading Stats**: Turn device-wide stats tracking on or off with **Track Reading Stats**. When tracking is on, you also get **Idle Time Threshold** and **All-time Stats** (**Automatic Backups** on devices with a clock, **Backup Now**, and **Reset All-time Stats**). Turning tracking off pauses new per-book and all-time stats but keeps the history and Time Left pace estimates already saved on the device. Stats entries and recorded-stat displays in menus and themes are hidden while tracking is off; the Dashboard can still show a saved Time Left estimate. Turn tracking back on to see the saved history and resume recording. Time and pages from the off period are not added later. See [Reader Features](https://github.com/Springwip/OrbitInk/wiki/Reader-features#turn-tracking-on-or-off) for per-book controls.
+- **Reading statistics**: Turn device-wide stats tracking on or off with **Track reading stats**. When tracking is on, you also get **Idle Time Threshold** and **All-time Stats** (**Automatic Backups** on devices with a clock, **Backup Now**, and **Reset All-time Stats**). Turning tracking off pauses new per-book and all-time stats but keeps the history and Time Left pace estimates already saved on the device. Stats entries and recorded-stat displays in menus and themes are hidden while tracking is off; the Dashboard can still show a saved Time Left estimate. Turn tracking back on to see the saved history and resume recording. Time and pages from the off period are not added later. See [Reader Features](https://github.com/Springwip/OrbitInk/wiki/Reader-features#turn-tracking-on-or-off) for per-book controls.
 
-- **WiFi Networks**: Save the Wi-Fi networks the device uses for file transfers and firmware updates.
+- **Wi-Fi**: Save the Wi-Fi networks the device uses for file transfers and firmware updates.
 
-- **KOReader Sync**: Account and options for syncing book progress with CrossPoint Sync or a KOReader-compatible server, plus reading stats and clippings on CrossPoint Sync. The sync actions themselves are in [File Transfer](#35-file-transfer-screen). See [Reading Stats Sync](https://github.com/Springwip/OrbitInk/wiki/Reading-stats-sync). **Smart sync** is the default for new setups and settles simple cases for you. Setups migrated from older versions keep **Ask on conflicts**; you can switch **Sync Behavior** at any time.
+- **BookOrbit**: Your server, account, download folder and sync options. See [BookOrbit integration](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-integration).
 
-- **OPDS Servers**: Manage one or more OPDS [(Open Publication Distribution System)](https://en.wikipedia.org/wiki/Open_Publication_Distribution_System) libraries (online book catalogs) for browsing and downloading books. See [OPDS Servers (Multiple Libraries)](#365-opds-servers-multiple-libraries) below.
+- **Transfers**: Opens the [File Transfer](#35-file-transfer-screen) screen.
 
-The rows below are in **Settings > Update**, the page that gathers the firmware entries. Its
-header button shows them as a list, with the release notes.
+- **Services and extensions**: Holds **KOReader Sync**, **OPDS Servers** and **[Plugins](https://github.com/Springwip/OrbitInk/wiki/Sd-plugins)**.
+  - **KOReader Sync**: Account and options for syncing book progress with CrossPoint Sync or a KOReader-compatible server, plus reading stats and clippings on CrossPoint Sync. The sync actions themselves are in [File Transfer](#35-file-transfer-screen). See [Reading Stats Sync](https://github.com/Springwip/OrbitInk/wiki/Reading-stats-sync). **Smart sync** is the default for new setups and settles simple cases for you. Setups migrated from older versions keep **Ask on conflicts**; you can switch **Sync Behavior** at any time.
+  - **OPDS Servers**: Manage one or more OPDS [(Open Publication Distribution System)](https://en.wikipedia.org/wiki/Open_Publication_Distribution_System) libraries (online book catalogs) for browsing and downloading books. See [OPDS Servers (Multiple Libraries)](#365-opds-servers-multiple-libraries) below.
+
+**Settings > Update** gathers the firmware entries on one page: the installed version, its
+release notes, the channel, the update check, the installation from the SD card and the return
+to the previous version.
 
 - **Check for Updates** and **Install from SD card**: Check for new firmware over Wi-Fi on the
   chosen channel, or install a `firmware.bin` file you placed on the SD card, whatever the channel.
@@ -376,13 +464,11 @@ header button shows them as a list, with the release notes.
   the installed test build until a newer release comes out, since the updater never installs an
   older version.
 
-- **Language** (in **Device**): Set the menu language. English is included. Download other interface languages on the reader or install them from SD; see [Languages](https://github.com/Springwip/OrbitInk/blob/develop/docs/languages.md). Text that has not been translated appears in English.
-
 #### 3.6.5 OPDS Servers (Multiple Libraries)
 
 OrbitInk supports saving multiple OPDS servers and switching between them when browsing catalogs.
 
-1. Open **Settings > System > OPDS Servers**.
+1. Open **Settings > Services and extensions > OPDS Servers**.
 
 2. Select **Add Server** to create a new entry, or select an existing server to edit it.
 
@@ -461,7 +547,7 @@ must be turned on separately. See [Reading Stats Sync](https://github.com/Spring
 
 ##### Option A: CrossPoint Sync Server (`sync.crosspointreader.com`)
 
-1. Open **Settings > System > KOReader Sync**.
+1. Open **Settings > Services and extensions > KOReader Sync**.
 2. Enter a **Username** and **Password**. Use the same details on every reader.
 3. Set **Server URL** to `https://sync.crosspointreader.com` and choose
    **CrossPoint** as the server type.
@@ -473,7 +559,7 @@ one on this server or keep using your existing server as described below.
 
 ##### Option B: Existing KOReader Account
 
-1. Open **Settings > System > KOReader Sync**.
+1. Open **Settings > Services and extensions > KOReader Sync**.
 2. Set **Server URL** to `https://sync.koreader.rocks` and choose **KOSync**
    as the server type.
 3. Enter your existing KOReader sync username and password.
@@ -513,14 +599,14 @@ The sleep screen is what the display shows while the device sleeps. To change it
 | **Cover + Custom** | The cover of the currently open book, shown only while actively reading. Falls back to **Custom** behavior when not reading.                           |
 | **Cover Overlay** | Draws a transparent sleep image over the current book cover. Uses the cover alone if no overlay is available, or a white background if no cover is available. |
 | **Page Overlay**   | Keeps the current reader page visible and draws a sleep wallpaper over it. If no wallpaper is available, the page remains visible while reading.       |
-| **Reading Stats**  | Recent reading stats. Falls back to **Minimal** while tracking is off for the device or recent book. Hidden while **Track Reading Stats** is off.      |
+| **Reading Stats**  | Recent reading stats. Falls back to **Minimal** while tracking is off for the device or recent book. Hidden while **Track reading stats** is off.      |
 | **Minimal**        | A compact sleep screen based on the Minimal home layout.                                                                                               |
 | **Minimal Stats**  | A compact sleep screen with recent reading stats, on supported devices; falls back to **Minimal** while tracking is off for the device or recent book. |
 | **Dashboard**      | A dashboard-style sleep screen (the former Dashboard theme's sleep screen).                                                                                           |
 | **Agenda**         | A light page: today's date in large type, then the current book's cover, title, progress and time left, and how to wake the reader. Without a book, the date alone. |
 | **Quick Resume**   | Keeps whatever was on the screen (a page or a menu) visible while the device sleeps.                                                                   |
 
-The same screen also has **Quick Resume on Timeout**. When it is on, the device uses **Quick Resume** whenever it falls asleep from inactivity (see **Time to Sleep** in [Settings > System > Device](#364-system)), whatever mode you chose above. Pressing Power to sleep still uses your chosen mode.
+The same screen also has **Quick Resume on Timeout**. When it is on, the device uses **Quick Resume** whenever it falls asleep from inactivity (see **Time to Sleep** in [Settings > Device](#364-system)), whatever mode you chose above. Pressing Power to sleep still uses your chosen mode.
 
 #### Cover settings
 
@@ -551,7 +637,7 @@ In **Page Overlay** mode, white BMP pixels and transparent PNG pixels let the cu
 
 ### 3.8 Boot Screen
 
-The **Custom Boot Screen** toggle is in **Settings > System > Device** and is enabled by
+The **Custom Boot Screen** toggle is in **Settings > Device** and is enabled by
 default. When it is on, you can replace the default OrbitInk logo shown during
 a cold boot with BMP images stored on the SD card. A configured custom boot
 screen is also shown after a power-button wake. This is separate from the
@@ -592,10 +678,10 @@ OrbitInk can load extra fonts from the SD card, beyond the built-in Lexend Deca 
 There are three ways to install fonts:
 
 1. **Manual SD card copy (recommended):** Download font files from [Inky](https://inky.orbitink.dev/#downloads) and copy them to `/.fonts/` (preferred) or `/fonts/` on your SD card.
-2. **Download from device:** Go to **Settings > Reader > Font Options > Download Fonts**, browse the available font families, and select one to download over Wi-Fi. Note that downloading over Wi-Fi can be unstable. If you see download errors, use one of the other methods.
+2. **Download from device:** Go to **Settings > Reading > Text > Download Fonts**, browse the available font families, and select one to download over Wi-Fi. Note that downloading over Wi-Fi can be unstable. If you see download errors, use one of the other methods.
 3. **Upload via web interface:** While in **File Transfer** mode, open the web UI in a browser and navigate to the **Fonts** tab to upload `.cpfont` files. For supported devices, `.ttf` font files can also be uploaded.
 
-Once installed, custom fonts appear in **Settings > Reader > Font Options > Font Family** alongside the built-in fonts.
+Once installed, custom fonts appear in **Settings > Reading > Text > Font Family** alongside the built-in fonts.
 
 See [SD Card Fonts](https://github.com/Springwip/OrbitInk/wiki/Sd-card-fonts) for full installation details and SD card folder structure.
 
@@ -656,13 +742,14 @@ right third for the previous page. If only one direction allows taps, taps
 across the page turn in that direction. The top and bottom gesture bands are
 reserved for vertical gestures, so taps in those bands do not turn pages.
 
-In the **EPUB reader**, swipe down to open the reader menu and swipe up to
-return Home. **TXT** books have fewer swipe shortcuts. These vertical gestures are separate from the page-turn
+In the **EPUB reader**, swipe up to open the Reader Menu and swipe down to open
+Quick settings. To leave the book, use **Exit book** in the Reader Menu (**Close
+book** on the 4 Plus) or the Home key. **TXT** books have fewer swipe shortcuts. These vertical gestures are separate from the page-turn
 settings above.
 
 Choose **Disabled** in **Next Page** or **Previous Page** to stop touch page
 turns in that direction without disabling the touchscreen's vertical reader-menu
-or frontlight gestures. **Disable Touchscreen**, in **Settings > Reader**,
+or frontlight gestures. **Disable Touchscreen**, in **Settings > Controls**,
 prevents screen-touch input while a book is open but keeps it available in
 reader menus. On **EEGO**, Up + Down is reserved for hardware reset and is
 unavailable as a shortcut or Quick Actions trigger. Restarting the EEGO
@@ -698,7 +785,7 @@ the slider track rounds the selected value to the nearest multiple of five.
 ### Footnote Navigation
 
 When reading an EPUB that contains footnotes, tap a reference or choose
-**Footnotes** from the Reader Menu's **More** tab (or an assigned shortcut).
+**Footnotes** from the Reader Menu's **More actions** (or an assigned shortcut).
 If there is one footnote, it opens directly. With several visible references,
 OrbitInk highlights them on the reading page: use the direction buttons to
 choose one and **Confirm** to open it, or tap the reference. Links without a
@@ -732,38 +819,67 @@ What is not supported with built-in reader fonts: Chinese, Japanese, Korean, Ara
 
 ## 5. Reader Menu
 
-Press **Confirm** while reading to open the Reader Menu. From here you can access reading utilities and navigation options without leaving the book.
+Swipe up on the page to open the Reader Menu (on button devices, press **Confirm**). The page
+stays visible above it.
 
-EPUB books use the same five icon tabs on touch and button devices:
+| EEGO Reader A4 | Metalio E-Ink 4 Plus |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-reader-menu.png" alt="The Reader Menu on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-reader-menu.png" alt="The Reader Menu on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
 
-| Tab (icon)               | Main options                                                                                                                                                    |
-| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Font** (letters)       | Reader Font (family, size, character spacing), Dictionary Font, Line/Word Spacing, Text Anti-Aliasing, Focus Reading, Guide Dots                                |
-| **Layout** (text lines)  | Margins, Orientation, Alignment, Images, Hyphenation, Publisher Page Numbers, paragraph spacing and publisher styling                                           |
-| **More** (three dots)    | Word lookup, Select Chapter, Go to %, Go to Stable Page when available, Recent pages once you have left a place in the book (the last five places read, with chapter, page and time), Auto Page Turn, Footnotes; Reading Stats on button devices when tracking is enabled     |
-| **Bookmarks** (bookmark) | Add/remove and view bookmarks, create/view clippings, screenshot, position QR; Sync Book, Nearby Position Sync, and Send Nearby Book on button devices          |
-| **Settings** (gear)      | Status Bars, Controls, Book Dictionary, EPUB Render Mode, Indexing Method, finished status, Track Reading Stats, cache/stats resets, Reset Book Reader Settings |
+*Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
 
-Some actions appear only when the book or device supports them. On touch
-screens, tap a tab and then an option. On button devices, **Left/Right** switch
-tabs, **Up/Down** select rows, and **Confirm** opens the selected option. Font,
-spacing, and margin changes have a live preview. Global settings use the same
-Left/Right tab and Up/Down row navigation.
+| Entry | What it opens |
+| --- | --- |
+| **Contents** | The chapter list |
+| **Text** | Text size, line spacing, margins, darkness, weight, font and justification |
+| **Bookmarks** | The bookmarks of the book |
+| **Annotations** | Your saved highlights |
+| **Dictionary** | Word lookup |
+| **Go to…** | A position in the book, by percentage |
+| **Switch book** | Your books in progress, to open another one |
 
-**Reset Book Reader Settings** restores the current EPUB's inherited global
+Sync, the frontlight and **More actions** are in the same menu: as icons at the top on the EEGO
+A4 (**More actions** is the **…** button), as named entries on the 4 Plus. **Exit book** (**Close
+book** on the 4 Plus) returns to Home.
+
+| EEGO Reader A4 | Metalio E-Ink 4 Plus |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-text.png" alt="The Text page on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-text.png" alt="The Text page on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+
+*Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
+
+The **Text** page previews your choices on a sample sentence. Its **Text options** button leads to
+the remaining font settings: publisher fonts, dictionary font, character, line and word spacing,
+text smoothing, **Focus Reading**, **Guide dots** and **Ruled lines**.
+
+**More actions** groups everything else:
+
+| Group | Entries |
+| --- | --- |
+| **Find your place** | Footnotes, Recent Pages (the last five places read, with chapter, page and time), Go to a publisher page, Looked-up words, Bookmarks and annotations |
+| **Reading** | Auto page turn, Orientation, Sleep Timer, Status bar, Reader controls, Refresh page, Text and font options, Page options |
+| **This book** | Book details, Book statistics, finished status, EPUB rendering mode, Book Dictionary, Book maintenance |
+| **Share and sync** | Take Screenshot, Show QR code, Sync & Transfer |
+
+**Book maintenance** holds the resets: reading pace, book cache, statistics and
+**Reset book settings**, with stats tracking, the indexing method and the word long-press action.
+Some entries appear only when the book or device supports them.
+
+In landscape, the menu keeps its former layout with five icon tabs (Font, Layout, More,
+Bookmarks and Settings), which hold the same settings.
+
+**Reset book settings** restores the current EPUB's inherited global
 reader defaults without deleting progress, bookmarks, clippings, or stats.
-**Delete Book Cache** rebuilds cached book data and keeps those reader choices.
+**Clear book cache** rebuilds cached book data and keeps those reader choices.
 
-TXT books have their own menu and a smaller set of options; the
-five-tab layout above is for EPUBs. For stats tracking, use **Track Reading
-Stats** in the EPUB **Settings** tab. For format-specific
+TXT books have their own menu and a smaller set of options. For format-specific
 features, see [Reader Features](https://github.com/Springwip/OrbitInk/wiki/Reader-features).
 
 Press **Back** at any time to close the menu and return to your current page.
 
 ### 5.1 Chapter Selection
 
-In EPUB books, open the Reader Menu's **More** tab and select **Select Chapter**.
+In EPUB books, open the Reader Menu and select **Contents**.
 
 1. Use **Left** (or **Up**), or **Right** (or **Down**) to highlight the desired chapter.
 2. Press **Confirm** to jump to that chapter.
@@ -775,9 +891,9 @@ In EPUB books, open the Reader Menu's **More** tab and select **Select Chapter**
 
 Bookmarks save your place in an EPUB so you can return to it later.
 
-To add or remove a bookmark: press **Confirm** to open the Reader Menu, open the **Bookmarks** tab, and choose **Add Bookmark** (or **Remove Bookmark** if the page already has one). A short popup confirms the change. You can also assign **Toggle Bookmark** to a button; see [Controls](#363-controls).
+To add or remove a bookmark: open the Reader Menu, then **More actions > Bookmarks and annotations**, and choose **Add Bookmark** (or **Remove Bookmark** if the page already has one). A short popup confirms the change. You can also assign **Toggle Bookmark** to a button; see [Controls](#363-controls).
 
-To go to a bookmark: open the Reader Menu, open the **Bookmarks** tab, choose **View Bookmarks**, select a bookmark, and press **Confirm**. To delete all of a book's bookmarks, choose **Clear Bookmark List** in the same tab; you will be asked to confirm.
+To go to a bookmark: open the Reader Menu, choose **Bookmarks**, then select a bookmark. To delete all of a book's bookmarks, choose **Delete bookmarks** in **Bookmarks and annotations**; you will be asked to confirm.
 
 Each book's bookmarks are saved on the SD card in the `.orbitink/bookmarks` folder.
 
@@ -803,7 +919,7 @@ OrbitInk is in active development. These are the current limits:
 
 For network, upload, and settings problems, see [Troubleshooting](https://github.com/Springwip/OrbitInk/wiki/Troubleshooting).
 
-**Reporting a bug or crash:** If something goes wrong, note what you were doing. After a crash, OrbitInk shows a **System Crash** screen and saves a report to the SD card. Look for `crash_report.txt` in the top (root) folder of the SD card and keep it with your notes. Press **Back** (or tap the screen) to leave the crash screen. You can also open **Settings > About > About** and choose **Export** to save a settings summary you can share; nothing is uploaded. See [Export Support Information](https://github.com/Springwip/OrbitInk/wiki/Troubleshooting#export-support-information).
+**Reporting a bug or crash:** If something goes wrong, note what you were doing. After a crash, OrbitInk shows a **System Crash** screen and saves a report to the SD card. Look for `crash_report.txt` in the top (root) folder of the SD card and keep it with your notes. Press **Back** (or tap the screen) to leave the crash screen. You can also open **Settings > About** and choose **Export** to save a settings summary you can share; nothing is uploaded. See [Export Support Information](https://github.com/Springwip/OrbitInk/wiki/Troubleshooting#export-support-information).
 
 **If the device keeps restarting (a "bootloop"):**
 

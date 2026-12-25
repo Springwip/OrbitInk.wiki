@@ -70,14 +70,14 @@ There are three ways to install fonts:
 
 This option downloads pre-built `.cpfont` packs straight to the reader.
 
-1. Go to **Settings > Reader > Font Options > Download Fonts**
+1. Go to **Settings > Reading > Text > Download Fonts**
 2. Connect to Wi-Fi if asked
 3. Browse the available font families and select one to download
-4. Downloaded fonts appear in **Settings > Reader > Font Options > Font Family**
+4. Downloaded fonts appear in **Settings > Reading > Text > Font Family**
 
 > [!NOTE]
 > To change which font sizes are downloaded, change **Download Font Size Range**
-> (in the same **Font Options** menu) _before_ downloading.
+> (in the same menu) _before_ downloading.
 
 ### Option 3: Upload via web browser
 
@@ -95,7 +95,7 @@ must be 2 MiB or smaller, and the family must total 6 MiB or less. See
 ## Dictionary Fonts
 
 EPUB books can use a different installed SD-card family for dictionary definitions.
-Set it for all books in **Settings > Reader > Font Options > Dictionary Font**, or for
+Set it for all books in **Settings > Reading > Dictionaries > Dictionary Font**, or for
 one book from the reader menu's font options. If a saved point size is no longer
 available, OrbitInk chooses the closest size from the dictionary family. When the
 reader is low on memory, the dictionary may show in your reader font instead. This

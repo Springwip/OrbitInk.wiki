@@ -7,7 +7,7 @@ This page covers reader features that go beyond basic page turning. It is not a 
 You can change how a book looks without leaving it. Open the Reader Menu from
 inside the book (on button devices, press **Confirm**).
 
-EPUB books use five icon tabs. The **Font** and **Layout** tabs hold things
+The **Text** page and its **Text options**, then **More actions > Page options**, hold things
 such as:
 
 - Font family and font size
@@ -17,15 +17,13 @@ such as:
 - [Publisher Page Numbers](#publisher-page-numbers)
 - [Focus Reading](#focus-reading) and [Guide Dots](#guide-dots)
 
-Changes take effect straight away, with a live preview for font, spacing, and
-margin choices. The **More**, **Bookmarks**, and **Settings** tabs hold
+The **Text** page shows your choices on a sample sentence. **More actions** holds
 navigation, reading tools, and per-book settings. See the
-[Reader Menu](https://github.com/Springwip/OrbitInk/wiki/User-guide#5-reader-menu) for the full tab map and button
-controls.
+[Reader Menu](https://github.com/Springwip/OrbitInk/wiki/User-guide#5-reader-menu) for the full map.
 
 Layout choices such as font size and margins can be saved for just that book,
 and they win over your global defaults. Status bar settings are always global.
-See [Global settings and individual books](https://github.com/Springwip/OrbitInk/wiki/User-guide#362-reader) to
+See [Global settings and individual books](https://github.com/Springwip/OrbitInk/wiki/User-guide#362-reading) to
 restore a book to your global defaults.
 
 If a book is slow to open or will not open because of complex publisher
@@ -41,10 +39,10 @@ stay engaged with the text and reduces mind-wandering.
 
 ### Enabling Focus Reading
 
-1. Open **Settings > Reader**.
+1. Open **Settings > Reading > Text**.
 2. Turn **Focus Reading** on.
 
-You can also turn it on from the Reader Menu's **Font** tab. The book is laid
+You can also turn it on from the Reader Menu, under **Text > Text options**. The book is laid
 out again, just as when you change the font, so give it a moment. Your EPUB
 file is not changed.
 
@@ -99,8 +97,8 @@ See [Scalable Fonts](https://github.com/Springwip/OrbitInk/wiki/Scalable-fonts) 
 ## Reader Status Bars
 
 The status bars are the strips at the top and bottom of the page. You can set
-them up separately from **Settings > Reader > Status Bars**, or from the EPUB
-Reader Menu's **Settings** tab, then **Status Bars**.
+them up separately from **Settings > Reading > Reading information > Status bar**, or from the EPUB
+Reader Menu's **More actions**, then **Status bar**.
 
 - Each bar has three left slots, one center slot, and three right slots. Fill
   each with an item such as the book or chapter title, chapter page count,
@@ -137,10 +135,9 @@ size. Use them when a book looks cramped, or when larger text needs more room.
 - **Character Spacing** ranges from -5 to +5 and adjusts the space between
   letters. It works in EPUB and TXT books.
 
-To change them while reading, open the Reader Menu, then use **Font > Line/Word
-Spacing** (for line and word spacing) or **Font > Reader Font > Character
-Spacing**. Each slider shows a live preview. To set defaults for all books, use **Settings > Reader >
-Font Options**.
+To change them while reading, open the Reader Menu, then use **Text > Text options**, then **Line/Word Spacing** or **Character
+Spacing**. Each slider shows a live preview. To set defaults for all books, use **Settings > Reading >
+Text**.
 
 Changing a spacing setting lays the book out again, so the number and positions
 of pages may change.
@@ -152,8 +149,8 @@ printed page numbers from a physical edition. When the book includes labeled
 page-break markers, OrbitInk displays those labels in the reader margin beside
 the matching content.
 
-To turn them on, open the Reader Menu and select **Layout > Publisher Page
-Numbers**, or use **Settings > Reader > Publisher Page Numbers**. If the EPUB
+To turn them on, open the Reader Menu and select **More actions > Page options > Publisher Page
+Numbers**, or use **Settings > Reading > Reading information > Publisher Page Numbers**. If the EPUB
 has no labeled page-break markers, there is nothing to show.
 
 Publisher page markers are kept by the **OrbitInk Default** and **Balanced**
@@ -169,13 +166,13 @@ the current screen layout.
 
 To turn them on:
 
-1. Open the Reader Menu and select the **Settings** tab.
-2. Select **Status Bars**.
+1. Open the Reader Menu and select **More actions**.
+2. Select **Status bar**.
 3. Select **Top Status Bar** or **Bottom Status Bar**.
 4. Choose a left, center, or right slot, then select **Stable Page Numbers**.
 
-You can then jump to a page with **Go to Stable Page** on the Reader Menu's
-**More** tab.
+You can then jump to a page with **Go to a publisher page** in the Reader Menu's
+**More actions**.
 
 A page number appears only if the EPUB contains this reference information. To
 add it, optimize the EPUB in the OrbitInk web interface (see
@@ -191,13 +188,13 @@ provided by the book itself.
 
 ## Images And Grayscale
 
-Choose **Images** in **Settings > Reader**, or on the Reader Menu's **Layout**
-tab for one EPUB book:
+Choose **Images** in **Settings > Reading > Page**, or under **More actions >
+Page options** in the Reader Menu for one EPUB book:
 
 - **Display** shows pictures in shades of gray (the default).
 - **Display (B&W)** shows pictures in plain black and white, equivalent to the
   former **Image Grayscale** setting being off.
-- **Placeholder** replaces pictures with their alternative text.
+- **Reserve space** replaces pictures with their alternative text.
 - **Suppress** removes pictures.
 
 Pictures are reduced by averaging every source pixel they cover, then spread
@@ -207,13 +204,12 @@ Settings screen opened after a gray picture takes one complete refresh, with a
 short flash, so the picture leaves no trace.
 
 Gray usually looks better for photos. These options are separate from
-**Text Anti-Aliasing**, which only smooths text. Existing global and per-book
+**Text smoothing**, which only smooths text. Existing global and per-book
 image preferences are preserved.
 
 ## Select Chapter
 
-To jump to a chapter, open the Reader Menu's **More** tab and select **Select
-Chapter**. It works in EPUB books that have a chapter list. You can also
+To jump to a chapter, open the Reader Menu and select **Contents**. It works in EPUB books that have a chapter list. You can also
 give **Select Chapter** to a button, a Quick Actions slot, or a touch gesture to
 open the list directly. See [Controls](https://github.com/Springwip/OrbitInk/wiki/Controls).
 
@@ -221,8 +217,8 @@ open the list directly. See [Controls](https://github.com/Springwip/OrbitInk/wik
 
 Guide Dots adds small dots between words. The idea comes from speed-reading guidance where focusing on the space between words can help peripheral vision pick up more of the surrounding text.
 
-Turn it on from **Settings > Reader > Guide Dots**, or from the Reader Menu's
-**Font** tab.
+Turn it on from **Settings > Reading > Text > Guide dots**, or from the Reader
+Menu, under **Text > Text options**.
 
 ## Force Paragraph Indents
 
@@ -236,8 +232,8 @@ This works when **Paragraph Alignment** is set to:
 - **Justify**
 - **Book's Style**
 
-Turn it on from **Settings > Reader > Page Layout > Force Paragraph Indents**,
-or from the Reader Menu's **Layout** tab.
+Turn it on from **Settings > Reading > Page > Paragraph indents**,
+or from the Reader Menu, under **More actions > Page options**.
 
 ## Auto Page Turn
 
@@ -245,8 +241,8 @@ Auto Page Turn advances pages on a timer while you read, which is handy for
 hands-free reading.
 
 You can pick any interval from 5 to 120 seconds, and the reader can remember a
-different interval for each book. Open the Reader Menu's **More** tab and select
-**Auto Page Turn** to set it up.
+different interval for each book. Open the Reader Menu's **More actions** and select
+**Auto page turn** to set it up.
 
 ## Time Left
 
@@ -258,7 +254,7 @@ skipping a chapter, going to a bookmark, or following a footnote do not throw it
 off.
 
 If the estimate was thrown off by unusual reading (for example, skimming), use
-**Reset Reading Pace** in the EPUB Reader Menu's **Settings** tab to start
+**Reset Reading Pace** in the EPUB Reader Menu, under **More actions > Book maintenance**, to start
 learning again from fresh page turns.
 
 ## Bookmarks
@@ -275,8 +271,8 @@ You can:
 
 ## Clippings And Highlights
 
-OrbitInk supports EPUB text clippings from the reader. Use **Create Clipping**
-from the reader menu or a configured shortcut, select text, and save it.
+OrbitInk supports EPUB text clippings from the reader. Use **More actions >
+Bookmarks and annotations > Save an annotation** in the Reader Menu, or a configured shortcut, select text, and save it.
 
 On button devices, move the cursor with the direction buttons, press **Select**
 at the first word, move to the last word, then press **Done**. On touchscreen
@@ -301,7 +297,7 @@ clipping from OrbitInk removes the saved clipping and highlight from the device
 UI, but it does not rewrite old entries that were already appended to
 `/My Clippings.txt`.
 
-Open **Clippings** from the Reader Menu's **Bookmarks** tab after saving a
+Open **Annotations** from the Reader Menu after saving a
 clipping. On touchscreen devices, tap a clipping to read its full text, swipe
 up or down to move through a long clipping, and tap **Open** to return to its
 location in the book. Touch and hold a clipping in the list, or its text in
@@ -334,7 +330,7 @@ For two-device syncing, see [Reading Stats Sync](https://github.com/Springwip/Or
 
 ### Turn tracking on or off
 
-The switch for all books is **Settings > System > Reading Stats > Track Reading
+The switch for all books is **Settings > Reading statistics > Track Reading
 Stats**. When it is off, OrbitInk stops recording new stats. It does not delete
 anything you have saved. Turn it back on and your history returns and recording
 resumes. Reading done while tracking was off is not added afterwards.
@@ -346,7 +342,7 @@ screen. The switch itself always stays in Settings so you can turn tracking back
 on.
 
 You can also pause stats for a single book while tracking is on. For an EPUB,
-use **Track Reading Stats** in the Reader Menu's **Settings** tab. You can also find it in the book's **Library**
+use **Track reading stats** in the Reader Menu, under **More actions > Book maintenance**. You can also find it in the book's **Library**
 or **Browse Files** menu. Pausing keeps the book's saved stats, stops adding new
 ones (including to the all-time totals), and hides that book's **Reading
 Stats** view. Turn it back on to show the history and resume recording.
@@ -355,8 +351,8 @@ Stats** view. Turn it back on to show the history and resume recording.
 
 OrbitInk can copy your place in an EPUB from one nearby OrbitInk reader to
 another, directly and without Wi-Fi or an account. Open the same EPUB on both
-readers, then open **Nearby Position Sync** on both. On button devices it is in
-the Reader Menu's **Bookmarks** tab. You can also give it to a shortcut. Press
+readers, then open **Nearby Position Sync** on both. It is in the Reader Menu, under
+**More actions > Sync & Transfer**, as **Sync position nearby**. You can also give it to a shortcut. Press
 **Share** on the reader that is already at the correct page.
 
 The receiving reader shows the incoming position and only applies it after you
@@ -366,7 +362,7 @@ For details and troubleshooting, see [Nearby Position Sync](https://github.com/S
 
 ## Finished Books And Read Folder
 
-You can mark a book as finished from the Reader Menu's **Settings** tab (the
+You can mark a book as finished from the Reader Menu's **More actions** (the
 same row changes to **Mark as Unfinished** afterwards). At 99% progress,
 OrbitInk also asks whether to mark the book as finished.
 
@@ -382,7 +378,7 @@ nothing, since the page is hidden; they work again once the menu is closed. For 
 the root of the card, the firmware's own files, `My Clippings.txt` and `crash_report.txt`,
 are never suggested.
 
-Two optional settings in **Settings > System > Files & Cache** tidy up after
+Two optional settings in **Settings > Storage** tidy up after
 finished books: **Move Finished Books to Read Folder** moves them to `/Read/` on
 the SD card, and **Clear Finished Books from History** removes a book from your
 recent books once you reach its end.
@@ -397,20 +393,20 @@ Examples include:
 - Shortcut actions on the Power button and button combinations
 - Touch gestures such as pinch to resize the font
 - Side-button shortcuts for changing font size, chapter, or orientation
-- Quick access to Controls from the Reader Menu's **Settings** tab
+- Quick access to Controls from the Reader Menu's **More actions**
 
 For the full controls reference, see [Controls](https://github.com/Springwip/OrbitInk/wiki/Controls).
 
 ## BookOrbit Home
 
-The Home screen is made of pages of tiles (the BookOrbit theme, OrbitInk's only one). Clock, date and battery stay in the status bar, which you configure as usual.
+Home has two pages. Clock and battery stay in the status bar.
 
-- **Home**: the current book, your reading streak, the week's reading, your yearly goal, and the other books you are reading.
-- **Statistics**: a year of reading, one square a day with its pattern showing how long you read, then a finish forecast for the current book, when you read and your all-time totals. The page is hidden while **Track Reading Stats** is off.
+- **Home**: the current book with its progress, the other books you are reading, the week's reading time and the books you finished.
+- **Statistics**: this week's reading, your all-time totals, a year of reading with one square a day, and the highlight of the day from BookOrbit. The page is hidden while **Track reading stats** is off.
 
-On button devices, **Left** and **Right** turn pages, **Up** and **Down** move between the tiles of the page, **Confirm** opens the selected tile (the current book first, so one press resumes reading), and **Back** opens the menu with everything else, Settings included. On touch devices, tap a tile, swipe left or right to change page, swipe up for the menu and down for Settings.
+On button devices, **Left** and **Right** turn pages, **Up** and **Down** move between the parts of the page, **Confirm** opens the selected one (the current book first, so one press resumes reading), and **Back** opens the menu. On touch devices, tap what you want to open, swipe left or right to change page, swipe up for the menu and down for Settings.
 
 The pages are fixed: Home cannot be customised. The [BookOrbit Home guide](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-home) describes them. A cover the device has not fetched yet comes with the next sync.
 
-Opening Home never uses the network. With a BookOrbit account, the goal, the badge, the highlight of the day, the shelves and reading from your other devices are refreshed by **Sync on Sleep**, or by selecting the BookOrbit tile. That tile shows how old the data is, and a message tells you what the refresh is doing while it runs. Reading on the device counts on Home straight away, books you finish included in the goal; once a sync has sent that reading to BookOrbit, the next refresh shows the server's own numbers. Without an account, every tile that needs one gives way to your own numbers.
+Opening Home never uses the network. With a BookOrbit account, the goal, the badge, the highlight of the day and reading from your other devices are refreshed by **Sync on Sleep**, or by **Sync** on the **BookOrbit** page. The line at the foot of Home shows when the last sync took place, and opens the sync history. Reading on the device counts on Home straight away, books you finish included in the goal; once a sync has sent that reading to BookOrbit, the next refresh shows the server's own numbers. Without an account, Home shows your own numbers.
 

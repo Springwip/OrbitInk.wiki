@@ -6,7 +6,7 @@ phone or computer. Each plugin has its own setup instructions.
 
 ## Enable plugins
 
-1. Open **Settings > System > Plugins** and choose **Enabled**.
+1. Open **Settings > Services and extensions > Plugins** and choose **Enabled**.
 2. Return to **Home** and open **Plugins**.
 
 Plugins are off on a fresh installation. If you upgrade with plugins already
@@ -78,7 +78,7 @@ Library, choose **Refresh Library** or look in **Browse Files**.
 - **Update:** Open Plugin Hub and use its update option when available. Follow
   the publisher's instructions for manually installed plugins. Back up any
   personal plugin settings before replacing files yourself.
-- **Disable all plugins:** Choose **Disabled** in **Settings > System > Plugins**.
+- **Disable all plugins:** Choose **Disabled** in **Settings > Services and extensions > Plugins**.
   This stops plugin features and background activity while keeping their files.
 - **Remove one plugin:** In **Home > Plugins**, highlight it and hold **Confirm**
   for about one second, or touch and hold its row. Choose **Uninstall** and
@@ -107,7 +107,7 @@ the time, connect it to Wi-Fi and try opening the book again.
 
 | Problem | What to try |
 | --- | --- |
-| **Plugins** is missing from Home | Enable it in **Settings > System > Plugins**. |
+| **Plugins** is missing from Home | Enable it in **Settings > Services and extensions > Plugins**. |
 | A manually copied plugin is missing | Check the folder location, unzip the download, and remove any extra folder layer. Reopen Plugins. The list supports up to 16 plugins. |
 | A plugin appears but does not open | Check whether it is web-only or works in the background. Follow its setup instructions in the browser. |
 | Sign-in fails or expires | Check your account details and restart sign-in. Approve a new code before it expires. |

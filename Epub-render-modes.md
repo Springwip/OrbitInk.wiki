@@ -43,14 +43,14 @@ Before opening the book:
 
 1. Long-press the EPUB in **Browse Files** or **Library** (touch and hold on a
    touchscreen).
-2. Choose **EPUB Render Mode**.
+2. Choose **EPUB rendering mode**.
 3. Pick a mode.
 
 While reading:
 
 1. Open the Reader Menu.
-2. Choose the **Settings** tab.
-3. Choose **EPUB Render Mode**.
+2. Choose **More actions**.
+3. Choose **EPUB rendering mode**.
 
 Changing the mode rebuilds that book's saved layout, so give it a moment. Your
 reading progress, bookmarks, clippings, reading stats, and your Focus Reading
@@ -59,7 +59,7 @@ and Guide Dots settings are kept.
 ## If a book still will not open
 
 If even Safe Mode cannot open the book, long-press it in **Browse Files** or
-**Library** and choose **Reset Book Reader Settings**. This clears only that
+**Library** and choose **Reset book settings**. This clears only that
 book's reader settings, including a saved Safe Mode or render mode. It keeps
 your reading progress, bookmarks, clippings, and reading stats. Then try
 [optimizing](https://inky.orbitink.dev) the EPUB or choosing a different

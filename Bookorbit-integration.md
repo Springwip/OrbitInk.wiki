@@ -22,7 +22,7 @@ That URL is what the device asks for below. The preconfigured plugin offered on 
 
 ### On the device
 
-1. Go to **Settings → System → BookOrbit Sync**.
+1. Go to **Settings → BookOrbit**.
 2. Fill in **Username** and **Password** — the KOReader sync credentials created above — and **Server URL**, the Sync server URL shown on the same page. The URL accepts a bare hostname (`books.example.com`); `https://` is assumed, and a pasted `/api/v1` or `/api/v1/koreader` suffix is stripped for you.
 3. Choose **Authenticate**. The device connects to WiFi and validates the credentials against your server. You should see _Successfully authenticated!_
 
@@ -75,7 +75,7 @@ Other messages:
 
 ## Syncing reading progress
 
-Open a book, then **Menu → Bookmarks tab → BookOrbit Sync**. The device compares the position stored on the server with your local one — chapter, page, percentage and the device name that last uploaded — and offers two choices:
+Open a book, then the Reader Menu and **More actions → Sync & Transfer → BookOrbit sync**. The device compares the position stored on the server with your local one — chapter, page, percentage and the device name that last uploaded — and offers two choices:
 
 - **Apply remote progress** — jump to the position from your other reader.
 - **Upload local progress** — publish your current position to the server.
@@ -84,7 +84,7 @@ The option matching the furthest-read position is preselected. If the server has
 
 ### Smart sync
 
-**Settings → System → BookOrbit Sync → Sync Behavior** chooses what a sync does with that screen. **Ask every time**, the default, always shows it. **Smart sync** resolves the clear cases on its own and only asks when asking is genuinely useful:
+**Settings → BookOrbit → Sync Behavior** chooses what a sync does with that screen. **Ask every time**, the default, always shows it. **Smart sync** resolves the clear cases on its own and only asks when asking is genuinely useful:
 
 - If the server is further ahead _and_ has moved since this device last synced the book, the server position is applied and you are back in the book.
 - If your local position is further ahead _and_ the server has not moved since this device last synced, your position is uploaded — the screen flashes "Upload successful" and returns on its own.
@@ -121,7 +121,7 @@ BookOrbit identifies books by the binary partial-MD5 hash of the EPUB file (the 
 
 ### Syncing when the device goes to sleep
 
-Turn on **Settings → System → BookOrbit Sync → Sync on Sleep** and the device syncs the book you last had open every time it goes to sleep, whether from the power button, the sleep timer or a Quick Lock timeout. The sleep screen goes up first. The device then joins a saved Wi-Fi network (the last one used first, then any other saved network in range), runs a full sync behind that screen, draws the sleep screen again and finishes going to sleep. Nothing else is shown. The second refresh is there because the sleep screen loses some contrast while the sync runs behind it; a Quick Resume screen comes back in plain black and white, without the smoothed text the reader draws.
+Turn on **Settings → BookOrbit → Sync on Sleep** and the device syncs the book you last had open every time it goes to sleep, whether from the power button, the sleep timer or a Quick Lock timeout. The sleep screen goes up first. The device then joins a saved Wi-Fi network (the last one used first, then any other saved network in range), runs a full sync behind that screen, draws the sleep screen again and finishes going to sleep. Nothing else is shown. The second refresh is there because the sleep screen loses some contrast while the sync runs behind it; a Quick Resume screen comes back in plain black and white, without the smoothed text the reader draws.
 
 - **Waking the device cancels the sync.** Press Power the way you would to wake it. The sync stops at its next step and the device wakes as usual. Whatever the sync had already sent is kept, and the rest follows on the next sync.
 - **Progress follows the Smart sync rules**, whatever **Sync Behavior** says, because nobody is there to answer the choice screen. When those rules cannot decide (the first sync of a book on this device, or both sides having moved), progress is left alone for your next manual sync. Highlights, bookmarks and reading sessions sync either way.
@@ -131,7 +131,7 @@ Each sync keeps Wi-Fi on for a few seconds, and longer when no saved network ans
 
 ### Syncing when a book opens
 
-Turn on **Settings → System → BookOrbit Sync → Sync When Opening a Book** (off by default) and opening a book from Home, the Library, In progress or a book's details first asks BookOrbit where you are. The device restarts into its network mode, joins a saved Wi-Fi network (never the Wi-Fi list), syncs that book with the Smart sync rules whatever **Sync Behavior** says, then opens it. When both sides have moved, the usual choice screen asks you. No saved network in range, a server that does not answer or a failed sync only cost the wait: the book then opens as it is.
+Turn on **Settings → BookOrbit → Sync When Opening a Book** (off by default) and opening a book from Home, the Library, In progress or a book's details first asks BookOrbit where you are. The device restarts into its network mode, joins a saved Wi-Fi network (never the Wi-Fi list), syncs that book with the Smart sync rules whatever **Sync Behavior** says, then opens it. When both sides have moved, the usual choice screen asks you. No saved network in range, a server that does not answer or a failed sync only cost the wait: the book then opens as it is.
 
 It is skipped for books BookOrbit does not know yet (neither downloaded from the catalog nor synced before), when no Wi-Fi network is saved, and when you come back to the book you just left (the reader, Quick Resume and the sync itself never check again). Expect a few seconds before the book opens, like a manual sync.
 
@@ -242,12 +242,22 @@ for a week.
 ### How faithful the timestamps are
 
 The EEGO A4 has a battery-backed clock chip, so every page event is stamped with
-the real time and lands exactly where it belongs. **Settings → System → Device →
-Sync Now** sets that clock from the network.
+the real time and lands exactly where it belongs. **Settings → Language and time →
+Sync Date/Time** sets that clock from the network.
 
 ## Browsing and downloading from the catalog
 
-Reach the catalog from **Settings → System → BookOrbit Sync → Browse Catalog**, or from the **BookOrbit** entry in the home menu (it appears once an account is configured).
+Reach the catalog from **Settings → BookOrbit → Browse Catalog**, or from **Catalog** on the **BookOrbit** page.
+
+The **BookOrbit** tab of the bottom bar opens that page. It shows the state of the sync with a
+**Sync** button, the book you are reading, the latest additions on your server, the catalog and
+the sync history. Its **…** button leads to the account, the sync policy and the download folder.
+
+| EEGO Reader A4 | Metalio E-Ink 4 Plus |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-bookorbit.png" alt="The BookOrbit page on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-bookorbit.png" alt="The BookOrbit page on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+
+*Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
 
 The root list contains:
 
@@ -293,9 +303,8 @@ When internal memory is short, the reader restarts briefly before it opens the c
 
 ## Clock in the status bar
 
-To show the time, open **Settings → Display → Status Bar** and put `Clock` in the left,
-center or right position; to see it while reading, add it to a reader bar under **Settings →
-Reader → Status Bars**. `Date` works the same way. Then set **Settings → System → Device →
+To show the time while you read, open **Settings → Reading → Reading information → Status bar** and put `Clock` in the left,
+center or right position. `Date` works the same way. Then set **Settings → Language and time →
 Time Zone** (summer time then changes by itself; **Manual** with **Clock UTC Offset** keeps a
 fixed offset) and **Clock Format**. The EEGO A4 reads its clock chip, so the time
 survives sleep without any extra setting. A clock you had turned on with the former **Hide

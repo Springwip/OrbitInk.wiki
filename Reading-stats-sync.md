@@ -6,7 +6,7 @@ nearby OrbitInk readers, without an account.
 
 ## Server Sync Settings
 
-1. Open **Settings > System > KOReader Sync**.
+1. Open **Settings > Services and extensions > KOReader Sync**.
 2. Enter your **Username** and **Password**. Choose **Sign Up** if you need an
    account, or **Authenticate** to check an existing one.
 3. Use the same server, account, and **Document Matching** choice on each reader.
@@ -176,6 +176,6 @@ To stop showing nearby totals on one reader, back up the SD card, then remove
 only `/.orbitink/synced_stats/` using a computer. This keeps that reader's own
 stats. Opening Nearby Stats Sync creates the folder again.
 
-To reset this reader's own totals, use **Settings > System > Reading Stats >
+To reset this reader's own totals, use **Settings > Reading statistics >
 All-time Stats > Reset All-time Stats**. Deleting books from the SD card does not
 delete their history from the sync server.

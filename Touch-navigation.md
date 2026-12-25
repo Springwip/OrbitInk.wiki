@@ -20,9 +20,16 @@ existing touchscreen and Up + Down behavior.
 
 Home has its own gestures: see
 [BookOrbit Home](https://github.com/Springwip/OrbitInk/wiki/Reader-features#bookorbit-home). The navigation bar at the bottom
-opens Home, **Library**, **BookOrbit** and **Settings**. With **Settings > Display > Swap
+opens Home, **Books**, **BookOrbit** and **Settings**. Swipe down from the top edge of the screen to open
+**Quick settings**: frontlight, night mode, touch lock and sync. With **Settings > Display > Swap
 Library/Files** on, its second tab is **Files** and opens Browse Files with the bar
 still shown; the Library then opens from the Home menu as a page with a back arrow.
+
+| EEGO Reader A4 | Metalio E-Ink 4 Plus |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/a4-quick.png" alt="Quick settings on the EEGO Reader A4 (simulator)" width="300"> | <img src="https://raw.githubusercontent.com/wiki/Springwip/OrbitInk/images/4plus-quick.png" alt="Quick settings on the Metalio E-Ink 4 Plus (simulator)" width="300"> |
+
+*Simulator captures with sample books. The 4 Plus has not been tried on real hardware yet.*
 
 ### Browse Files
 
@@ -32,13 +39,15 @@ or swipe right starting from the left edge.
 
 ### The Home menu
 
-Back on Home opens the menu. It lists what the navigation bar does not reach:
+Tap **…** on Home, or swipe up, to open the menu. It lists what the navigation bar does not reach:
 
-- **Browse Files** (or **Library**, when Swap Library/Files is on)
+- **In progress**, the books you are reading
+- **My reading**, while reading stats are tracked
+- **Bookmarks and annotations**, if you have saved any
+- **Files** (or **Library**, when Swap Library/Files is on)
+- **Transfers**
 - **Plugins**, if any are installed
-- **Statistics**, while reading stats are tracked
-- **Bookmarks & Clippings**, if you have saved any
-- **File Transfer**
+- **Sync history**
 
 ## Going back
 

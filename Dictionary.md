@@ -24,8 +24,8 @@ Example folder structure: `SDCARD/.dictionaries/Cambridge/*.dict`. Make sure the
 
 1. Copy your dictionary folder(s) to the SD card, inside `/.dictionaries/` or `/dictionaries/`. The reader uses only one of these: if both exist, `/.dictionaries/` is used and `/dictionaries/` is ignored.
 2. If no dictionary has been selected before, the first dictionary in the alphabetical device list is selected automatically.
-3. To choose between multiple dictionaries, open **Settings > Reader > Dictionary** on the device and select one from the list.
-4. To use a different dictionary for one book, open the Reader Menu, go to the Settings tab (gear icon), and choose **Book Dictionary**. See [Per-Book Dictionary](#per-book-dictionary).
+3. To choose between multiple dictionaries, open **Settings > Reading > Dictionaries > Dictionary** on the device and select one from the list.
+4. To use a different dictionary for one book, open the Reader Menu, then **More actions**, and choose **Book Dictionary**. See [Per-Book Dictionary](#per-book-dictionary).
 
 ### Preparing Compressed or Large Dictionaries
 
@@ -48,11 +48,11 @@ lookup, the reader can try preparing it again next time.
 
 ## Looking Up a Word
 
-The **Look Up Word** option in the reader menu is only visible when a dictionary is active.
+Looking up a word needs an active dictionary.
 
 ### Buttons
 
-1. Open the reader menu and choose **Look Up Word**.
+1. Open the reader menu and choose **Dictionary**.
 2. The page becomes a word-select overlay - one word is highlighted, initially near the centre of the page.
 3. Use **Up/Down** to move between rows, **Left/Right** to move between words on the same row.
 4. Press **Confirm** to look up the highlighted word.
@@ -62,7 +62,7 @@ The **Look Up Word** option in the reader menu is only visible when a dictionary
 
 In an EPUB with the touchscreen enabled, touch and hold a
 word for about one second, then lift your finger to open its definition.
-Under **Settings > Controls > Taps & Gestures > Long-press Text**, choose
+Under **Settings > Controls > Taps & Gestures > Word long-press action**, choose
 **Clip** to save the word immediately or **Ask** to show the floating
 **Look Up** and **Clip** toolbar. Dragging across words opens the toolbar
 in all three modes.
@@ -157,7 +157,7 @@ Button selection and selection inside definitions stay on the current page.
 
 Each book can have its own dictionary, independent of the global setting.
 
-1. Open the reader menu, navigate to the 3rd tab (settings gear icon) and choose **Book Dictionary**.
+1. Open the reader menu, select **More actions** and choose **Book Dictionary**.
 2. Select a dictionary from the picker.
 3. The per-book choice is saved and restored each time the book is opened.
 4. To remove the override, open **Book Dictionary** and select **Use Global**. The picker shows the current global dictionary name in parentheses next to Use Global.
@@ -172,7 +172,7 @@ Using **Switch Dictionary** during a word lookup is temporary. It applies only t
 
 Each book maintains its own lookup history, accessible from the reader menu.
 
-1. Open the reader menu and choose **Lookup History**.
+1. Open the reader menu, select **More actions** and choose **Looked-up words**.
 2. Each entry shows the searched word and a status indicator:
    - Square root (√) -- found directly
    - Tilde (~) -- resolved via stemming or alternate forms
@@ -187,7 +187,7 @@ The history screen shows the 50 most recent entries. You can go back through up 
 
 ## IPA Phonetic Characters
 
-Dictionary definitions use the active reader font and size by default. If at least one dictionary is installed, you can set the default dictionary font and size in **Settings > Reader > Font Options**. Books inherit those defaults unless you choose a different font or size in the reader menu's **Dictionary Font** option. Choose **Use Global** there to return a book to the global dictionary font
+Dictionary definitions use the active reader font and size by default. If at least one dictionary is installed, you can set the default dictionary font and size in **Settings > Reading > Dictionaries**. Books inherit those defaults unless you choose a different font or size in the reader menu's **Dictionary Font** option. Choose **Use Global** there to return a book to the global dictionary font
 and size defaults. When the reader uses an SD-card font, you can choose a different dictionary size while keeping that same family; built-in reader fonts continue to use their active size. A saved size with no matching file uses the closest available size from the dictionary family.
 
 The dictionary font is used while a definition is open. Closing it returns to your reading font. If a book's selected dictionary font is missing, the definition temporarily uses the global dictionary font. If that is also unavailable, it falls back to the reader font. The per-book selection is kept so it resumes automatically if you reinstall the family.

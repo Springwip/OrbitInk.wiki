@@ -10,7 +10,7 @@ Deleting the whole `.orbitink` folder resets everything in it: caches, settings,
 
 If a book looks wrong after an update, or you want to free up space, you can clear just the book caches without touching your settings or all-time stats:
 
-**Settings > System > Files & Cache > Clear Reading Cache**
+**Settings > Storage > Clear Reading Cache**
 
 Books are laid out again the next time you open them, so the first open is slower.
 
