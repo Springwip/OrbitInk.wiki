@@ -326,7 +326,7 @@ Newer versions add reading-streak and time charts, editable stat dates, idle-tim
 filtering, reset controls, and backups. Reading stats can also be shown as a
 sleep screen, including **Minimal Stats**.
 
-For two-device syncing, see [Reading Stats Sync](https://github.com/Springwip/OrbitInk/wiki/Reading-stats-sync).
+To share reading statistics between devices, see [BookOrbit integration](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-integration).
 
 ### Turn tracking on or off
 
@@ -346,19 +346,6 @@ use **Track reading stats** in the Reader Menu, under **More actions > Book main
 or **Browse Files** menu. Pausing keeps the book's saved stats, stops adding new
 ones (including to the all-time totals), and hides that book's **Reading
 Stats** view. Turn it back on to show the history and resume recording.
-
-## Nearby Position Sync
-
-OrbitInk can copy your place in an EPUB from one nearby OrbitInk reader to
-another, directly and without Wi-Fi or an account. Open the same EPUB on both
-readers, then open **Nearby Position Sync** on both. It is in the Reader Menu, under
-**More actions > Sync & Transfer**, as **Sync position nearby**. You can also give it to a shortcut. Press
-**Share** on the reader that is already at the correct page.
-
-The receiving reader shows the incoming position and only applies it after you
-confirm it.
-
-For details and troubleshooting, see [Nearby Position Sync](https://github.com/Springwip/OrbitInk/wiki/Nearby-position-sync).
 
 ## Finished Books And Read Folder
 

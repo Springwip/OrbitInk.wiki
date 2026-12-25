@@ -42,7 +42,7 @@ The device then presents the token with every BookOrbit request, as the `CF-Acce
 
 ## Server certificates
 
-Every `https://` connection the reader makes (BookOrbit, KOReader sync, statistics upload,
+Every `https://` connection the reader makes (BookOrbit,
 OPDS catalogs, downloads and updates) checks the server's certificate: it must chain to a
 known certificate authority, name the address you entered, and be valid today. A refused
 certificate stops the request; it is never retried without the check, and there is no

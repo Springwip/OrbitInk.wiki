@@ -18,6 +18,25 @@ Minimum requirement: one `.dict` or `.dict.dz` and one uncompressed `.idx` file 
 
 ---
 
+## French Dictionary
+
+**Settings > Reading > Dictionaries** can download the French Wiktionnaire over Wi-Fi, unpack it on
+the SD card and select it. No computer and no plugin are needed.
+
+| Choice | Download | On the card | Content |
+| --- | --- | --- | --- |
+| **Get the French dictionary** | 51 MB | 80 MB | Every entry, with examples and etymologies |
+| **Get the light French dictionary** | 27 MB | 54 MB | Definitions only, without proper nouns, examples and etymologies |
+
+Both recognise conjugated and plural forms, and are ready for the first lookup. Downloading the
+same one again replaces it. The other dictionaries on the card are not changed.
+
+The text comes from [Wiktionnaire](https://fr.wiktionary.org), converted by
+[xxyzz](https://github.com/xxyzz/wiktionary_stardict) and simplified for OrbitInk, under the
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.
+
+---
+
 ## Setting Up a Dictionary
 
 Example folder structure: `SDCARD/.dictionaries/Cambridge/*.dict`. Make sure the dictionary folder is **NOT** nested like `/Cambridge/Cambridge/*.dict`

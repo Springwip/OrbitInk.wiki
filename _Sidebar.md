@@ -13,8 +13,6 @@
 
 - [BookOrbit integration](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-integration)
 - [BookOrbit Home](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-home)
-- [Reading Stats Sync](https://github.com/Springwip/OrbitInk/wiki/Reading-stats-sync)
-- [Nearby Position Sync](https://github.com/Springwip/OrbitInk/wiki/Nearby-position-sync)
 
 **Reading**
 
@@ -28,7 +26,6 @@
 **Files and tools**
 
 - [Web Server Guide](https://github.com/Springwip/OrbitInk/wiki/Webserver)
-- [Nearby File Transfer](https://github.com/Springwip/OrbitInk/wiki/Nearby-file-transfer)
 - [Plugins](https://github.com/Springwip/OrbitInk/wiki/Sd-plugins)
 - [Data Cache](https://github.com/Springwip/OrbitInk/wiki/Data-cache)
 

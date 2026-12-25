@@ -23,10 +23,6 @@ This guide covers day-to-day device use. Your books, settings, and reading progr
       - [3.6.4 System](#364-system)
       - [3.6.5 OPDS Servers (Multiple Libraries)](#365-opds-servers-multiple-libraries)
       - [3.6.6 Web Settings (Wi-Fi + OPDS)](#366-web-settings-wi-fi--opds)
-      - [3.6.7 KOReader Sync Quick Setup](#367-koreader-sync-quick-setup)
-        - [Option A: CrossPoint Sync Server (`sync.crosspointreader.com`)](#option-a-crosspoint-sync-server-synccrosspointreadercom)
-        - [Option B: Existing KOReader Account](#option-b-existing-koreader-account)
-        - [Option C: Your Own Sync Server](#option-c-your-own-sync-server)
     - [3.7 Sleep Screen](#37-sleep-screen)
       - [Cover settings](#cover-settings)
       - [Custom images](#custom-images)
@@ -160,7 +156,7 @@ The Browse Files screen lets you look through the folders on the SD card. The fu
 - **Select Several Items:** Tap the check mark in the heading, or choose **Select** in a file or folder's action menu. Tap rows to tick them (folders do not open while selecting); **All** ticks every item of the folder. **Move** opens a folder picker: browse to the destination and tap **Move here**. **Delete** asks first, with **Cancel** focused. With buttons, **Confirm** ticks the focused row and holding **Confirm** opens Move, Delete, All and Cancel selection. **Back** leaves the selection.
   - Each book moves with its reading position, statistics, bookmarks, clippings, BookOrbit link and Library series. A folder moves book by book into a folder of the same name, which is then removed once empty: if the reader turns off midway, every book is in one of the two folders, and the same move finishes the job.
   - Hidden items (names starting with a dot) and the card's system folders are never selected or used as a destination, even with **Show Hidden Files** on. An item whose name already exists at the destination stays where it is, and so does a folder that would put a book deeper than the five folder levels the Library reads. When a folder is selected, the delete confirmation gives the number of books inside. The result says how many items were moved or deleted, and why any stayed.
-- **Book Actions:** EPUB files can also show options such as **Delete Cache**, **Mark Finished**, and **Track reading stats** from the same action menu. Turning tracking off for a book keeps its saved stats; it only stops new tracking for that book. Other actions in the menu include renaming and, for books, sending to another nearby reader.
+- **Book Actions:** EPUB files can also show options such as **Delete Cache**, **Mark Finished**, and **Track reading stats** from the same action menu. Turning tracking off for a book keeps its saved stats; it only stops new tracking for that book. Other actions in the menu include renaming.
 
 ### 3.4 Library Screen
 
@@ -224,17 +220,6 @@ The web interface also supports **WebDAV**, allowing you to mount the device as 
 Download links for files already on the device are available in the web interface, so you can retrieve books or screenshots over Wi-Fi without connecting a cable.
 
 A **Wi-Fi signal strength indicator** is displayed on-screen during joined-network web server sessions.
-
-The **KOReader Sync** section syncs with your sync server account (set up in
-**Settings > Services and extensions > KOReader Sync**): **Sync Books** syncs progress, reading
-stats, and clippings for every book, while **Sync Reading Stats** and **Sync
-Clippings** upload only that data. The last two appear when that data is turned
-on under **What to Sync**. See [Reading Stats Sync](https://github.com/Springwip/OrbitInk/wiki/Reading-stats-sync#ways-to-sync).
-
-Below it, the **Nearby Device** section has **Receive File**, which receives a supported
-book or image directly from another nearby OrbitInk reader without joining a
-Wi-Fi network. See [Nearby File Transfer](https://github.com/Springwip/OrbitInk/wiki/Nearby-file-transfer) for the
-complete sender and receiver workflow.
 
 The screen also includes **USB Drive**. This exposes the reader's SD
 card to a computer over USB for direct file management. See the
@@ -383,7 +368,7 @@ On the EEGO A4 the entries are **Home Button**, **Power Button**, **Side Buttons
 
   **Quick-return from Footnotes** appears in this menu after you assign **Footnotes** to the short- or long-press Power action, or to **Long-press Back** or **Long-press Menu**. When it is on, a short Power press returns from a footnote page to the page you were reading.
 
-- **Front Buttons** (devices with front buttons): **Remap Buttons** and **Remap Buttons (Reader)** let you choose which physical button does what. **Orientation Aware** can make the front buttons follow the screen orientation (**No**, **Nav Buttons**, or **All Buttons**). The other three set what holding a button does while you read:
+- **Front Buttons** (devices with front buttons): **Orientation Aware** can make the front buttons follow the screen orientation (**No**, **Nav Buttons**, or **All Buttons**). The other three set what holding a button does while you read:
   - **Long-press** (default **Off**): what holding a page-turn button does - **Chapter Skip** (next or previous chapter), **Change Font Size**, or **Orientation Change**.
   - **Long-press Back** (default **Browse Files**): the action for holding **Back**.
   - **Long-press Menu** (default **Off**): the action for holding **Confirm** (the menu button). Choose any of the shortcut actions above, such as **Sync Book** or **Library**.
@@ -424,7 +409,7 @@ This part covers the rest of Settings: the **System** group, **Reading statistic
 **Connections** group.
 
 - **Device**: Holds **Device Name**, **Time to Sleep** and **Custom Boot Screen**.
-  - **Device Name**: The name BookOrbit, KOReader sync and nearby transfers see. Left empty, a fresh installation uses "OrbitInk EEGO A4" ("OrbitInk Metalio" on the Metalio); a reader updated from an earlier version keeps its former default name, "Crossink EEGO A4", so BookOrbit still recognizes it.
+  - **Device Name**: The name BookOrbit sees. Left empty, a fresh installation uses "OrbitInk EEGO A4" ("OrbitInk Metalio" on the Metalio); a reader updated from an earlier version keeps its former default name, "Crossink EEGO A4", so BookOrbit still recognizes it.
   - **Time to Sleep**: How long the device stays idle before it goes to sleep on its own, in minutes, or **Never**.
   - **Custom Boot Screen**: On by default. When it is off, OrbitInk shows the standard logo at startup and keeps the current sleep screen visible when you wake it with the Power button, even if a custom image or boot-screen folder is set up. Turning it off does not delete your image or folders; turn it back on to use them again. See [Boot Screen](#38-boot-screen).
 
@@ -442,8 +427,7 @@ This part covers the rest of Settings: the **System** group, **Reading statistic
 
 - **Transfers**: Opens the [File Transfer](#35-file-transfer-screen) screen.
 
-- **Services and extensions**: Holds **KOReader Sync**, **OPDS Servers** and **[Plugins](https://github.com/Springwip/OrbitInk/wiki/Sd-plugins)**.
-  - **KOReader Sync**: Account and options for syncing book progress with CrossPoint Sync or a KOReader-compatible server, plus reading stats and clippings on CrossPoint Sync. The sync actions themselves are in [File Transfer](#35-file-transfer-screen). See [Reading Stats Sync](https://github.com/Springwip/OrbitInk/wiki/Reading-stats-sync). **Smart sync** is the default for new setups and settles simple cases for you. Setups migrated from older versions keep **Ask on conflicts**; you can switch **Sync Behavior** at any time.
+- **Services and extensions**: Holds **OPDS Servers** and **[Plugins](https://github.com/Springwip/OrbitInk/wiki/Sd-plugins)**.
   - **OPDS Servers**: Manage one or more OPDS [(Open Publication Distribution System)](https://en.wikipedia.org/wiki/Open_Publication_Distribution_System) libraries (online book catalogs) for browsing and downloading books. See [OPDS Servers (Multiple Libraries)](#365-opds-servers-multiple-libraries) below.
 
 **Settings > Update** gathers the firmware entries on one page: the installed version, its
@@ -523,68 +507,6 @@ Behavior notes:
 - Leaving Password blank while editing keeps the existing saved password unchanged.
 - The web UI can save hidden-network names, but connecting to hidden networks still depends on the device-side Wi-Fi connection flow.
 
-#### 3.6.7 KOReader Sync Quick Setup
-
-OrbitInk can sync your reading progress between devices using a sync server. It also works with KOReader apps and devices that use the same server and account.
-
-Use the same server and account on every device you want to sync. There is no
-default server: sync stays off until you enter a **Server URL**. An account saved
-by an earlier version keeps the server it was using. The BookOrbit server is
-refused here, because BookOrbit sync already sends it your progress; use
-**Settings > BookOrbit** for it. The check compares host names, so another sync
-service behind the same host name (one reverse proxy for both) is refused too:
-give it its own host name. With such a server, **Sync** in the reader runs
-BookOrbit sync instead, and this page says why KOReader sync is off.
-
-**Server Type** should match the service you use:
-
-- **CrossPoint** for CrossPoint Sync, including your own hosted copy.
-- **KOSync** for `sync.koreader.rocks` or another standard KOReader sync server.
-- **Other** only if your service's setup instructions ask for it.
-
-Reading stats and clippings also need a compatible CrossPoint Sync server and
-must be turned on separately. See [Reading Stats Sync](https://github.com/Springwip/OrbitInk/wiki/Reading-stats-sync).
-
-##### Option A: CrossPoint Sync Server (`sync.crosspointreader.com`)
-
-1. Open **Settings > Services and extensions > KOReader Sync**.
-2. Enter a **Username** and **Password**. Use the same details on every reader.
-3. Set **Server URL** to `https://sync.crosspointreader.com` and choose
-   **CrossPoint** as the server type.
-4. On your first device, select **Sign Up** to create an account. On other
-   devices, select **Authenticate**.
-
-An account from a different sync server does not transfer automatically. Create
-one on this server or keep using your existing server as described below.
-
-##### Option B: Existing KOReader Account
-
-1. Open **Settings > Services and extensions > KOReader Sync**.
-2. Set **Server URL** to `https://sync.koreader.rocks` and choose **KOSync**
-   as the server type.
-3. Enter your existing KOReader sync username and password.
-4. Select **Authenticate**. If you need a new account, choose **Sign Up** first.
-
-##### Option C: Your Own Sync Server
-
-If you already run a sync server, enter its full address, choose the matching
-**Server Type**, then enter your account details and select **Authenticate**.
-Ask the server administrator for the address and account setup instructions.
-Use an HTTPS address and a password you do not reuse for other accounts.
-The reader checks the server's HTTPS certificate; for a private or self-signed
-certificate, see [Server certificates](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-integration#server-certificates).
-
-If your service requires **Custom Header 1/2**, copy the complete values from
-its setup instructions. These settings can usually be left empty. Clear a row
-to remove it; saved values are hidden.
-
-##### Syncing While Reading
-
-Once any of the options above is set up, open the Reader Menu while reading and select **Sync Book**. You can also assign **Sync Book** to a Power button or side-button action to start a sync directly.
-
-- With **Sync Behavior** set to **Ask on conflicts**, OrbitInk asks only when the server's position differs from yours: choose **Apply Remote** to jump to remote progress or **Upload Local** to push current progress. With no remote position it uploads without asking, and matching positions show **Already synced**.
-- With **Sync Behavior** set to **Smart sync**, OrbitInk auto-resolves simple cases: upload when no remote progress exists, confirm and leave both unchanged when local and remote progress are already synchronized, upload when local progress is further ahead, or apply remote when remote progress is further ahead.
-
 ### 3.7 Sleep Screen
 
 The sleep screen is what the display shows while the device sleeps. To change it, open **Settings > Display > Sleep Screen**. The **Wallpaper** row picks the mode:
@@ -663,8 +585,7 @@ If an image cannot be opened, OrbitInk uses another available boot image or its
 standard logo. With no custom image or boot-screen folder, waking normally
 keeps the sleep screen visible.
 
-If new images are not being picked, upload them through **File Transfer** or
-**Nearby File Transfer** so the reader notices the change.
+If new images are not being picked, upload them through **File Transfer** so the reader notices the change.
 
 > [!TIP]
 > Use an uncompressed BMP at your device's screen resolution for the best result: 552x768 pixels on the EEGO A4. Images with other dimensions are centered and scaled down as needed.
@@ -797,7 +718,7 @@ Calibre put on `<span>` elements and anchors far into a long chapter. The first 
 chapter already laid out can take a moment longer, while OrbitInk records that anchor; later
 jumps are immediate.
 
-After following an in-book link to a full chapter, sleeping or closing the book reopens on the last page read. Back retains the three most recent link origins across reopening and KOReader sync. If you close a transient footnote preview, the book resumes on the page that opened that preview, with any earlier link origins still available through Back.
+After following an in-book link to a full chapter, sleeping or closing the book reopens on the last page read. Back retains the three most recent link origins across reopening. If you close a transient footnote preview, the book resumes on the page that opened that preview, with any earlier link origins still available through Back.
 
 ### System Navigation
 

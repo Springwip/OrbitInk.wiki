@@ -31,10 +31,7 @@ trust, or in hotspot mode when you control who is connected.
 | **Calibre Wireless** | You want to receive books from the CrossPoint Calibre plugin workflow. |
 | **Create Hotspot**   | You want the reader to create its own open Wi-Fi network.              |
 
-The File Transfer screen also lists **USB Drive**,
-the **KOReader Sync** actions, and **Nearby Device** options. Those do not use the
-web server. See [Reading Stats Sync](https://github.com/Springwip/OrbitInk/wiki/Reading-stats-sync) and
-[Nearby File Transfer](https://github.com/Springwip/OrbitInk/wiki/Nearby-file-transfer).
+The File Transfer screen also lists **USB Drive**, which does not use the web server.
 
 ## Join a Network Mode
 
@@ -100,7 +97,7 @@ The Overview shows battery, library and BookOrbit cards, the recent sync activit
 (newest first, failures with their cause), the device status (model, firmware
 version, serial number, Wi-Fi status, IP address, free memory, a link to the Home
 screen preview). The BookOrbit card and the recent activity read the sync log, which
-BookOrbit, KOReader and statistics syncs all write; a reader whose log holds no sync yet
+the BookOrbit syncs write; a reader whose log holds no sync yet
 shows the time of its last server check instead.
 
 ### Diagnostics

@@ -206,7 +206,7 @@ Available actions include:
 - **Refresh Screen**
 - **Change Font**, **Guide Dots**, **Focus Reading**, **Dark Mode**
 - **Auto Page Turn**
-- **Sync Book**, **Nearby Position Sync**
+- **Sync Book**
 - **Library**, **Browse Files**
 - **File Transfer**, **Calibre Wireless**, **Join a Network**, **Create Hotspot**
 - **Take Screenshot**
