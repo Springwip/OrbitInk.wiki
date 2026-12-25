@@ -18,20 +18,27 @@ Minimum requirement: one `.dict` or `.dict.dz` and one uncompressed `.idx` file 
 
 ---
 
-## French Dictionary
+## Downloading a Dictionary
 
-**Settings > Reading > Dictionaries** can download the French Wiktionnaire over Wi-Fi, unpack it on
-the SD card and select it. No computer is needed.
+**Settings > Reading > Dictionaries > Download a dictionary** opens a list. Choose one: the reader
+downloads it over Wi-Fi, unpacks it on the SD card and selects it. No computer is needed.
 
 | Choice | Download | On the card | Content |
 | --- | --- | --- | --- |
-| **Get the French dictionary** | 51 MB | 80 MB | Every entry, with examples and etymologies |
-| **Get the light French dictionary** | 27 MB | 54 MB | Definitions only, without proper nouns, examples and etymologies |
+| **Français** | 48.3 MB | 77 MB | French, every entry with examples and etymologies |
+| **Français léger** | 25.7 MB | 51 MB | French definitions only, without proper nouns, examples and etymologies |
+| **Português** | 10.3 MB | 25 MB | Portuguese, every entry with examples and etymologies |
+| **English** | 48.0 MB | 66 MB | English definitions only, without pronunciations, examples and etymologies |
+| **Português-français** | 2.1 MB | 6 MB | Portuguese words explained in French |
+| **English-français** | 6.1 MB | 7 MB | English words explained in French |
 
-Both recognise conjugated and plural forms, and are ready for the first lookup. Downloading the
-same one again replaces it. The other dictionaries on the card are not changed.
+They recognise conjugated and plural forms, and are ready for the first lookup. The list marks those
+already installed; downloading one again replaces it. The other dictionaries on the card are not
+changed: go back to one with the **Dictionary** setting, or give a book its own with
+[Per-Book Dictionary](#per-book-dictionary).
 
-The text comes from [Wiktionnaire](https://fr.wiktionary.org), converted by
+The texts come from the French, Portuguese and English editions of
+[Wiktionary](https://www.wiktionary.org), converted by
 [xxyzz](https://github.com/xxyzz/wiktionary_stardict) and simplified for OrbitInk, under the
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.
 
