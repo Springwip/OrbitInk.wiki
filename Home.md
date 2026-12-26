@@ -6,7 +6,7 @@ OrbitInk is a personal firmware project shared without a support commitment. Rea
 
 Back up your SD card first. Metalio E-Ink 4 Plus support is experimental. Please wait for hardware validation before installing it.
 
-These guides follow [2.1.0-beta.10](https://github.com/Springwip/OrbitInk/releases/tag/v2.1.0-beta.10). Your release may differ. Check its [release notes](https://github.com/Springwip/OrbitInk/releases).
+These guides follow [1.0.0-rc.1](https://github.com/Springwip/OrbitInk/releases/tag/v1.0.0-rc.1). Your release may differ. Check its [release notes](https://github.com/Springwip/OrbitInk/releases).
 
 | EEGO Reader A4 | Metalio E-Ink 4 Plus |
 | :---: | :---: |
