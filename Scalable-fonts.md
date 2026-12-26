@@ -31,10 +31,6 @@ font list then shows "Bitter (not downloaded)". A `Bitter` folder is not listed 
 font. When Bitter is in use, its four faces (421 KB) are held in PSRAM, so nothing is read from the card
 while you turn pages.
 
-Only if the reader cannot reach the network: copy the `fonts` folder of `orbitink-bitter-pack.zip`,
-published with each OrbitInk release, to the root of the SD card. Versions before 1.0.0-rc.1 also need
-this, because the Bitter they download does not show in the font list.
-
 ## Add your own scalable fonts
 
 1. Copy your `.ttf` or `.otf` files into a family folder on the SD card, such as
