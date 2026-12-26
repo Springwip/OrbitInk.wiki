@@ -47,4 +47,4 @@ file itself, your reading progress, bookmarks, clippings, or reading stats.
 Indexing Method changes when the work happens. It does not make the work
 smaller. If a difficult book is still slow, or OrbitInk runs out of memory on
 it, try a lighter [EPUB Render Mode](https://github.com/Springwip/OrbitInk/wiki/Epub-render-modes), or
-[optimize](https://inky.orbitink.dev) the EPUB before copying it to the device.
+optimize the EPUB before copying it to the device.

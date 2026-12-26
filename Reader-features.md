@@ -176,7 +176,7 @@ You can then jump to a page with **Go to a publisher page** in the Reader Menu's
 
 A page number appears only if the EPUB contains this reference information. To
 add it, optimize the EPUB in the OrbitInk web interface (see
-[File Transfer](https://github.com/Springwip/OrbitInk/wiki/Webserver)) or with [Inky](https://inky.orbitink.dev)
+[File Transfer](https://github.com/Springwip/OrbitInk/wiki/Webserver))
 before copying it to the reader. In the optimizer's settings,
 **Characters per Page** sets the size of a reference page. The default is 1,500
 characters. Lower values make more, shorter pages, and higher values make fewer,

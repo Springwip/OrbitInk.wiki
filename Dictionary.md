@@ -1,7 +1,7 @@
 # Dictionary
 
 > [!TIP]
-> For the best experience, prepare your dictionary on a computer using the OrbitInk web companion tool [Inky](https://inky.orbitink.dev/#dictionary-tools). It prepares the files for faster lookups. A dictionary you have not prepared also works if its `.idx` file is uncompressed: the first lookup may take longer while the reader prepares it.
+> A dictionary works as is if its `.idx` file is uncompressed: the first lookup may take longer while the reader prepares it.
 
 ## Supported Format
 
@@ -60,11 +60,8 @@ Dictzip-compressed `.dict.dz` files work directly. Keep the matching uncompresse
 SD file, then reuses it for paging. The file is removed when changing definitions
 or leaving the viewer. If both `.dict` and `.dict.dz` exist, `.dict` is preferred.
 
-Decompress `.idx.gz` on a computer first. Use
-[Inky](https://inky.orbitink.dev/#dictionary-tools) to prepare `.syn.dz` files.
-Preparation is also recommended
-for large dictionaries to make lookups faster. If compressed lookup fails because
-memory is tight, prepare the dictionary with Inky or decompress `.dict.dz` on a computer.
+Decompress `.idx.gz` on a computer first. If compressed lookup fails because
+memory is tight, decompress `.dict.dz` on a computer.
 
 Both `.dict` and `.dict.dz` dictionaries can be used without preparation. The first lookup
 may take longer; later lookups should be quicker. If you cancel that first
@@ -223,23 +220,6 @@ Built-in fonts can show some pronunciation symbols only approximately. If you se
 You can download the OrbitInk SD card catalog of fonts with pronunciation symbols included from [Inky](https://inky.orbitink.dev/#downloads).
 
 ---
-
-## Dictionary Tools
-
-### Inky
-
-The OrbitInk companion app, [Inky](https://inky.orbitink.dev/#dictionary-tools), prepares one StarDict dictionary at a time and prepares its files for fast lookups. It accepts either:
-
-- an uncompressed dictionary folder; or
-- a `.zip`, `.tar.zst`, or `.rar` archive containing that folder or its dictionary files.
-
-1. Open Inky's **Dictionary Tools** page.
-2. Drag the dictionary archive or folder onto the upload area. Alternatively, click it and choose **Archive** or **Folder**.
-3. Select **Prepare Dictionary**. The input must include matching `.ifo`, `.idx`, and `.dict` or `.dict.dz` files. `.syn` and `.syn.dz` are optional.
-4. Download the prepared ZIP when the job finishes, then unzip it into `/.dictionaries/` or `/dictionaries/` on the SD card. Keep the resulting dictionary folder intact.
-
-Keep all files from the prepared ZIP together. The prepared download is available
-for 10 minutes.
 
 ## Where to find dictionaries
 

@@ -62,5 +62,5 @@ If even Safe Mode cannot open the book, long-press it in **Browse Files** or
 **Library** and choose **Reset book settings**. This clears only that
 book's reader settings, including a saved Safe Mode or render mode. It keeps
 your reading progress, bookmarks, clippings, and reading stats. Then try
-[optimizing](https://inky.orbitink.dev) the EPUB or choosing a different
+optimizing the EPUB or choosing a different
 [Indexing Method](https://github.com/Springwip/OrbitInk/wiki/Epub-indexing).
