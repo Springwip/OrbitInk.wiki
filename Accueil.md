@@ -11,7 +11,7 @@ OrbitInk est mon firmware personnel, partagé sans engagement de support. Tu peu
 3. [Configure BookOrbit](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-integration#setting-up-your-bookorbit-account) si tu veux synchroniser tes lectures. Vérifie la [progression](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-integration#syncing-reading-progress) puis les [annotations](https://github.com/Springwip/OrbitInk/wiki/Bookorbit-integration#syncing-highlights-and-bookmarks).
 4. Personnalise la [lecture](https://github.com/Springwip/OrbitInk/wiki/Reader-features), les [polices](https://github.com/Springwip/OrbitInk/wiki/Sd-card-fonts) et le [dictionnaire](https://github.com/Springwip/OrbitInk/wiki/Dictionary).
 
-Les guides détaillés sont en anglais et suivent la [2.1.0-beta.8](https://github.com/Springwip/OrbitInk/releases/tag/v2.1.0-beta.8). En cas de difficulté, consulte le [dépannage](https://github.com/Springwip/OrbitInk/wiki/Troubleshooting).
+Les guides détaillés sont en anglais et suivent la [2.1.0-beta.10](https://github.com/Springwip/OrbitInk/releases/tag/v2.1.0-beta.10). En cas de difficulté, consulte le [dépannage](https://github.com/Springwip/OrbitInk/wiki/Troubleshooting).
 
 ## L’interface
 
