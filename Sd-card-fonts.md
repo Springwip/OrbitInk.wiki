@@ -7,9 +7,10 @@ writing systems (Chinese/Japanese/Korean, Cyrillic, Greek, and more).
 - Ordinary static TrueType (`.ttf`) and OpenType (`.otf`) font files, used
   directly in any size.
 
-## Available Pre-Built Fonts
+## Available Fonts
 
-You can view pre-built fonts available for download at [Inky](https://inky.orbitink.dev/#downloads).
+The 24 families the reader can download are listed in [OrbitInk-Assets](https://github.com/Springwip/OrbitInk-Assets#fonts), with their
+origin and license.
 
 ## Converting Custom Fonts with CrossPoint's Font Builder
 
@@ -29,11 +30,34 @@ also already request these marks.
 
 There are three ways to install fonts:
 
-### Option 1: Manual SD card copy (Fastest)
+### Option 1: Download from the reader
 
-1.  Download pre-built `.cpfont` files from [Inky](https://inky.orbitink.dev/#downloads),
-    or use your own static `.ttf` or `.otf` files.
-    - If you downloaded a `.zip`, extract it first.
+This option downloads one of the 24 prepared families straight to the reader.
+
+1. Go to **Settings > Reading > Text > Download Fonts**
+2. Connect to Wi-Fi if asked
+3. Browse the available font families and select one to download
+4. Downloaded fonts appear in **Settings > Reading > Text > Font Family**
+
+From version 1.0.0-rc.1 these are `.ttf` or `.otf` files, usable in every size from 8 to 22 pt.
+
+### Option 2: Upload via web browser
+
+1. Start **File Transfer** and connect through **Join a Network** or **Create Hotspot**
+2. Open the web address shown on the reader (see the [Web Server Guide](https://github.com/Springwip/OrbitInk/wiki/Webserver))
+3. Open the **Fonts** tab
+4. Select a folder containing one font family, then upload its `.cpfont` files
+   or its static `.ttf` or `.otf` files.
+
+For the full range of text styles with a `.ttf` or `.otf` family, include regular,
+bold, italic, and bold italic files. Variable fonts are not supported. Each file
+must be 2 MiB or smaller, and the family must total 6 MiB or less. See
+[Scalable Fonts](https://github.com/Springwip/OrbitInk/wiki/Scalable-fonts) for more about using them.
+
+### Option 3: Manual SD card copy
+
+1.  Prepare your own static `.ttf` or `.otf` files, or `.cpfont` files made with the
+    Font Builder.
 2.  Copy font family folders to one of two locations on your SD card:
     - `/.fonts/` - hidden folder (preferred; keeps the SD card tidy when
       hidden files are not shown on your device)
@@ -66,32 +90,6 @@ There are three ways to install fonts:
 3.  Insert the SD card and power on your OrbitInk device. If it was already on,
     restart it so the new fonts are found.
 
-### Option 2: Download from device
-
-This option downloads pre-built `.cpfont` packs straight to the reader.
-
-1. Go to **Settings > Reading > Text > Download Fonts**
-2. Connect to Wi-Fi if asked
-3. Browse the available font families and select one to download
-4. Downloaded fonts appear in **Settings > Reading > Text > Font Family**
-
-> [!NOTE]
-> To change which font sizes are downloaded, change **Download Font Size Range**
-> (in the same menu) _before_ downloading.
-
-### Option 3: Upload via web browser
-
-1. Start **File Transfer** and connect through **Join a Network** or **Create Hotspot**
-2. Open the web address shown on the reader (see the [Web Server Guide](https://github.com/Springwip/OrbitInk/wiki/Webserver))
-3. Open the **Fonts** tab
-4. Select a folder containing one font family, then upload its `.cpfont` files
-   or its static `.ttf` or `.otf` files.
-
-For the full range of text styles with a `.ttf` or `.otf` family, include regular,
-bold, italic, and bold italic files. Variable fonts are not supported. Each file
-must be 2 MiB or smaller, and the family must total 6 MiB or less. See
-[Scalable Fonts](https://github.com/Springwip/OrbitInk/wiki/Scalable-fonts) for more about using them.
-
 ## Dictionary Fonts
 
 EPUB books can use a different installed SD-card family for dictionary definitions.
@@ -102,7 +100,8 @@ reader is low on memory, the dictionary may show in your reader font instead. Th
 is normal. See [Dictionary](https://github.com/Springwip/OrbitInk/wiki/Dictionary) for more.
 
 Choose a font that includes pronunciation symbols if you use a dictionary.
-Prepared dictionary fonts are available from [Inky](https://inky.orbitink.dev/#downloads).
+Among the fonts the reader downloads, ChareInk, GentiumBookPlus, Inter, NotoSansExtended,
+NotoSerifExtended, OpenDyslexic, SourceCodePro, SourceSans3 and Tinos have them all.
 
 ### Damaged font files
 

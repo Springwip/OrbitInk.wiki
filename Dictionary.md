@@ -32,8 +32,9 @@ downloads it over Wi-Fi, unpacks it on the SD card and selects it. No computer i
 | **Português-français** | 2.1 MB | 6 MB | Portuguese words explained in French |
 | **English-français** | 6.1 MB | 7 MB | English words explained in French |
 
-They recognise conjugated and plural forms, and are ready for the first lookup. The list marks those
-already installed; downloading one again replaces it. The other dictionaries on the card are not
+They recognise conjugated and plural forms, and are ready for the first lookup. The list comes from
+[OrbitInk-Assets](https://github.com/Springwip/OrbitInk-Assets) once the reader is on Wi-Fi. It marks those
+already installed, and those replaced since you downloaded them; downloading one again replaces it. The other dictionaries on the card are not
 changed: go back to one with the **Dictionary** setting, or give a book its own with
 [Per-Book Dictionary](#per-book-dictionary).
 
@@ -217,7 +218,7 @@ The dictionary font is used while a definition is open. Closing it returns to yo
 
 Built-in fonts can show some pronunciation symbols only approximately. If you see a filled diamond, choose an SD-card font that includes that character.
 
-You can download the OrbitInk SD card catalog of fonts with pronunciation symbols included from [Inky](https://inky.orbitink.dev/#downloads).
+You can download fonts with pronunciation symbols from **Settings > Reading > Text > Download Fonts**; [SD Card Fonts](https://github.com/Springwip/OrbitInk/wiki/Sd-card-fonts#dictionary-fonts) lists them.
 
 ---
 

@@ -5,30 +5,35 @@ scalable, so you can pick any size from 8 to 22 pt. You can also add your own
 static TrueType (`.ttf`) and OpenType (`.otf`) fonts; the A4's PSRAM makes this
 possible.
 
+## Download fonts from the reader
+
+Go to **Settings > Reading > Text > Download Fonts**, connect to Wi-Fi if asked, and choose a family. The
+24 families are scalable: one download gives every size from 8 to 22 pt, for 0.2 to 3.4 MB depending on the
+family. They come from [OrbitInk-Assets](https://github.com/Springwip/OrbitInk-Assets), which lists the origin and license of each font.
+
+A family installed by an older version as `.cpfont` files keeps working and shows an update. Updating it
+replaces those files with the scalable ones.
+
+This applies from version 1.0.0-rc.1.
+
 ## Bitter resource pack
 
-Lexend Deca is stored in the firmware. Bitter is not: it ships as a small
-resource pack for the SD card, which frees 421 KB of firmware space for updates.
+Lexend Deca is stored in the firmware. Bitter is not, which frees 421 KB of firmware space for updates.
 Bitter stays in the font list as a built-in choice.
 
-1. Get the pack: the `orbitink-bitter-pack.zip` file published with each
-   OrbitInk release, or build it from the source tree with
-   `python3 scripts/build_bitter_pack.py <folder> --zip orbitink-bitter-pack.zip`.
-2. Copy its `fonts` folder to the root of the SD card, so the card holds
-   `/fonts/Bitter/Bitter-Regular.ttf`, `Bitter-Bold.ttf`, `Bitter-Italic.ttf` and
-   `Bitter-BoldItalic.ttf` (the hidden `/.fonts/Bitter/` location works too). The
-   pack also holds the font licence (`OFL.txt`). You can also upload the four
-   files into a family named `Bitter` from the **Fonts** tab of the web interface.
-3. Choose **Bitter** under **Settings > Reading > Text > Font Family**, or
+1. Go to **Settings > Reading > Text > Download Fonts** and choose **Bitter**.
+2. Choose **Bitter** under **Settings > Reading > Text > Font Family**, or
    from the font picker while reading.
 
-Nothing is downloaded automatically and no network is needed. If the pack is
-missing, incomplete, unreadable or damaged, the reader shows the text in Lexend
-Deca and keeps your Bitter choice: put the pack back and Bitter returns, with the
-same page layout as before. The font list then shows "Bitter (SD pack missing)".
-A `Bitter` folder is not listed a second time as a custom font. When the pack is
-in use its four faces (421 KB) are held in PSRAM, so nothing is read from the
-card while you turn pages.
+If the pack is missing, incomplete, unreadable or damaged, the reader shows the text in Lexend Deca and
+keeps your Bitter choice: download Bitter again and it returns, with the same page layout as before. The
+font list then shows "Bitter (not downloaded)". A `Bitter` folder is not listed a second time as a custom
+font. When Bitter is in use, its four faces (421 KB) are held in PSRAM, so nothing is read from the card
+while you turn pages.
+
+Only if the reader cannot reach the network: copy the `fonts` folder of `orbitink-bitter-pack.zip`,
+published with each OrbitInk release, to the root of the SD card. Versions before 1.0.0-rc.1 also need
+this, because the Bitter they download does not show in the font list.
 
 ## Add your own scalable fonts
 

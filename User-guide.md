@@ -310,14 +310,14 @@ settings. Older saved books may need this reset before they can inherit
 individual global changes. **Clear book cache** does not reset these choices.
 
 - **Text**: Opens a submenu with the font and text spacing choices:
-  - **Font Family**: The font used for reading. "Lexend Deca" (default) and "Bitter" are built in (on the EEGO A4 and Metalio, Bitter needs the Bitter pack on the SD card, see [Scalable fonts](https://github.com/Springwip/OrbitInk/wiki/Scalable-fonts#bitter-resource-pack); without it the text shows in Lexend Deca); fonts you add to the SD card appear here too (see [Custom Fonts](#39-custom-fonts-sd-card)).
+  - **Font Family**: The font used for reading. "Lexend Deca" (default) and "Bitter" are built in (Bitter has to be downloaded once from **Download Fonts**, see [Scalable fonts](https://github.com/Springwip/OrbitInk/wiki/Scalable-fonts#bitter-resource-pack); without it the text shows in Lexend Deca); fonts you download or add to the SD card appear here too (see [Custom Fonts](#39-custom-fonts-sd-card)).
   - **Font Size**: Every whole point size from **8-22 pt** (scalable fonts); see [Scalable Fonts](https://github.com/Springwip/OrbitInk/wiki/Scalable-fonts). The default is 14 pt.
   - **Font rendering**: Fine-tune how TrueType fonts are drawn.
   - **Line Spacing**: The gap between lines, as a percentage from 70% to 200% (default 100%).
   - **Word Spacing**: In EPUB books, a slider from -4 (tighter) to +4 (wider) with a live preview; 0 is normal. You can also reach it in the Reader Menu under **Text > Text options > Line/Word Spacing**. Changing it reflows the current book, so page positions may change.
   - **Character Spacing**: A slider from -5 (tighter) to +5 (wider) with a live preview; 0 is normal. It is also in the Reader Menu under **Text > Text options**.
   - **Text smoothing**: Smooths the edges of text using shades of gray.
-  - **Download Fonts**: Download font families over Wi-Fi. **Download Font Size Range** sets which sizes are downloaded to save space (8-12pt, 10-16pt, 14-20pt, or 8-20pt).
+  - **Download Fonts**: Download font families over Wi-Fi, each in every size from 8 to 22 pt.
 
 - **Page**: Opens a submenu with these choices:
   - **Orientation**: How the screen is turned while reading: "Portrait" (default), "Landscape CW", "Portrait 180°", or "Landscape CCW".
@@ -593,9 +593,9 @@ OrbitInk can load extra fonts from the SD card, beyond the built-in Lexend Deca 
 
 There are three ways to install fonts:
 
-1. **Manual SD card copy (recommended):** Download font files from [Inky](https://inky.orbitink.dev/#downloads) and copy them to `/.fonts/` (preferred) or `/fonts/` on your SD card.
-2. **Download from device:** Go to **Settings > Reading > Text > Download Fonts**, browse the available font families, and select one to download over Wi-Fi. Note that downloading over Wi-Fi can be unstable. If you see download errors, use one of the other methods.
-3. **Upload via web interface:** While in **File Transfer** mode, open the web UI in a browser and navigate to the **Fonts** tab to upload `.cpfont` files. For supported devices, `.ttf` font files can also be uploaded.
+1. **Download from the reader (recommended):** Go to **Settings > Reading > Text > Download Fonts**, browse the available font families, and select one to download over Wi-Fi.
+2. **Upload via web interface:** While in **File Transfer** mode, open the web UI in a browser and navigate to the **Fonts** tab to upload your own `.ttf`, `.otf` or `.cpfont` files.
+3. **Manual SD card copy:** Copy your own font files to `/.fonts/` (preferred) or `/fonts/` on your SD card.
 
 Once installed, custom fonts appear in **Settings > Reading > Text > Font Family** alongside the built-in fonts.
 
